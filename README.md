@@ -53,6 +53,8 @@ python -m streamlit run app.py
 
 Select this repository, the `main` branch, and `app.py`. Choose Python 3.12 in Advanced settings. The app loads its precomputed aggregate data and forecast artifacts from `demo/`, and requires no secrets. For a refreshed standalone snapshot from an authorized local analysis, run `python scripts/export_demo.py deployment-build` with a new destination and review its allowlisted aggregate files before publication.
 
+Community Cloud reads the root `requirements.txt`. Joblib 1.5.1 and scikit-learn 1.6.1 are pinned for the locally fitted estimators. The aggregate app reads the published forecast and diagnostics and does not deserialize models at startup. Existing deployments that point to a script under `pages/` use the same grouped navigation and theme.
+
 [Streamlit deployment documentation](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) · [Submission guide](SUBMISSION_GUIDE.md)
 
 ## Documentation

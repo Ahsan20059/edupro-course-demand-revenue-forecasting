@@ -1,10 +1,16 @@
+# Dashboard runtime
 streamlit==1.46.1
 pandas==2.2.3
 numpy==2.3.5
+plotly==6.2.0
+
+# Private workbook ingestion and fitted models
 openpyxl==3.1.5
 scikit-learn==1.6.1
-plotly==6.2.0
-matplotlib==3.10.3
 joblib==1.5.1
-pytest==8.4.1
+
+# Report generation and tests
+matplotlib==3.10.3
+Pillow==11.3.0
 reportlab==5.1.0
+pytest==8.4.1

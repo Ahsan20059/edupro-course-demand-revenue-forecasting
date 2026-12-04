@@ -4,7 +4,6 @@ from dataclasses import dataclass
 from html import escape
 import json
 
-import joblib
 import numpy as np
 import pandas as pd
 import plotly.express as px
@@ -80,6 +79,8 @@ def context():
 
 @st.cache_resource
 def load_models():
+    import joblib
+
     return joblib.load(MODELS / "weekly.joblib")
 
 

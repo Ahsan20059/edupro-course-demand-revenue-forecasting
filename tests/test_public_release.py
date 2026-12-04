@@ -38,3 +38,19 @@ def test_public_data_schemas_are_allowlisted():
     }
     for name, columns in schemas.items():
         assert pd.read_csv(ROOT / "demo" / f"{name}.csv", nrows=0).columns.tolist() == columns.split(",")
+
+
+def test_legacy_cloud_entry_works_without_joblib(monkeypatch):
+    import sys
+
+    monkeypatch.setitem(sys.modules, "joblib", None)
+    monkeypatch.setattr(dashboard, "PUBLIC", True)
+    dashboard.read_context.clear()
+    try:
+        entry = ROOT / "pages" / "scenario_simulator.py"
+        app = AppTest.from_file(str(entry), default_timeout=20).run()
+        assert not app.exception and not app.error
+        assert app.title[0].value == "Overview"
+        assert any("Aggregate demo" in item.value for item in app.sidebar.caption)
+    finally:
+        dashboard.read_context.clear()

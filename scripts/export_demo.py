@@ -63,7 +63,7 @@ def export(destination):
     app_src.mkdir()
     for filename in ["__init__.py", "dashboard.py", "data.py", "forecasting.py"]:
         shutil.copy2(ROOT / "src" / filename, app_src / filename)
-    package_names = {"streamlit", "pandas", "numpy", "plotly", "joblib"}
+    package_names = {"streamlit", "pandas", "numpy", "plotly"}
     requirements = (ROOT / "requirements.txt").read_text().splitlines()
     (destination / "requirements.txt").write_text("\n".join(line for line in requirements if line.split("==")[0] in package_names) + "\n")
     (destination / "README.md").write_text(

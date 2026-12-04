@@ -1,29 +1,52 @@
-from pathlib import Path
-
+"""Streamlit entry point shared by the dashboard and legacy page scripts."""
 import streamlit as st
 
-from src.dashboard import PUBLIC
+from src import dashboard
+from src.data import ROOT
 
-ROOT = Path(__file__).resolve().parent
-st.set_page_config(page_title="EduPro Insights", page_icon=str(ROOT / "assets/logo.svg"),
-                   layout="wide", initial_sidebar_state="auto")
-st.html(ROOT / "assets/styles.css")
-st.logo(str(ROOT / "assets/wordmark.svg"), icon_image=str(ROOT / "assets/logo.svg"), size="large")
-nav = st.navigation({
-    "Overview": [st.Page("pages/overview.py", title="Dashboard", icon=":material/dashboard:", default=True)],
-    "Analytics": [
-        st.Page("pages/course_demand.py", title="Course Demand", icon=":material/bar_chart:"),
-        st.Page("pages/revenue_forecast.py", title="Revenue Forecast", icon=":material/show_chart:"),
-        st.Page("pages/category_analytics.py", title="Category Analytics", icon=":material/category:"),
-        st.Page("pages/instructor_analytics.py", title="Instructor Analytics", icon=":material/groups:"),
-    ],
-    "Predictive Intelligence": [
-        st.Page("pages/scenario_simulator.py", title="Scenario Simulator", icon=":material/tune:"),
-        st.Page("pages/model_performance.py", title="Model Performance", icon=":material/analytics:"),
-        st.Page("pages/explainability.py", title="Explainability", icon=":material/insights:"),
-    ],
-    "Resources": [st.Page("pages/data_explorer.py", title="Data Explorer", icon=":material/table_view:")],
-}, expanded=True)
-with st.sidebar:
-    st.caption("v1.0 · " + ("Aggregate demo" if PUBLIC else "Local workspace"))
-nav.run()
+
+def run():
+    st.set_page_config(
+        page_title="EduPro Insights",
+        page_icon=str(ROOT / "assets/logo.svg"),
+        layout="wide",
+        initial_sidebar_state="auto",
+    )
+    st.html(ROOT / "assets/styles.css")
+    st.logo(
+        str(ROOT / "assets/wordmark.svg"),
+        icon_image=str(ROOT / "assets/logo.svg"),
+        size="large",
+    )
+    nav = st.navigation({
+        "Overview": [
+            st.Page(dashboard.overview, title="Dashboard", icon=":material/dashboard:", default=True),
+        ],
+        "Analytics": [
+            st.Page(dashboard.course_demand, title="Course Demand", icon=":material/bar_chart:"),
+            st.Page(dashboard.revenue, title="Revenue Forecast", icon=":material/show_chart:",
+                    url_path="revenue_forecast"),
+            st.Page(dashboard.categories, title="Category Analytics", icon=":material/category:",
+                    url_path="category_analytics"),
+            st.Page(dashboard.instructors, title="Instructor Analytics", icon=":material/groups:",
+                    url_path="instructor_analytics"),
+        ],
+        "Predictive Intelligence": [
+            st.Page(dashboard.scenario, title="Scenario Simulator", icon=":material/tune:",
+                    url_path="scenario_simulator"),
+            st.Page(dashboard.model_performance, title="Model Performance", icon=":material/analytics:"),
+            st.Page(dashboard.explanations, title="Explainability", icon=":material/insights:",
+                    url_path="explainability"),
+        ],
+        "Resources": [
+            st.Page(dashboard.explorer, title="Data Explorer", icon=":material/table_view:",
+                    url_path="data_explorer"),
+        ],
+    }, expanded=True)
+    with st.sidebar:
+        st.caption("v1.0 · " + ("Aggregate demo" if dashboard.PUBLIC else "Local workspace"))
+    nav.run()
+
+
+if __name__ == "__main__":
+    run()
