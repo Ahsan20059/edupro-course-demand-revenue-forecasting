@@ -1,0 +1,625 @@
+Week,CourseCategory,Revenue,Demand
+2025-01-01,Artificial Intelligence,6859.3099999999995,23
+2025-01-01,Business,4801.7,28
+2025-01-01,Cybersecurity,394.26,13
+2025-01-01,Data Science,1134.07,21
+2025-01-01,Design,552.74,10
+2025-01-01,Digital Marketing,1311.48,15
+2025-01-01,Finance,172.9,11
+2025-01-01,Machine Learning,3.9000000000000004,15
+2025-01-01,Marketing,0.0,22
+2025-01-01,Programming,2833.68,19
+2025-01-01,Project Management,3737.15,16
+2025-01-01,Web Development,305.06,17
+2025-01-08,Artificial Intelligence,5917.68,24
+2025-01-08,Business,4313.78,18
+2025-01-08,Cybersecurity,1182.78,16
+2025-01-08,Data Science,1016.39,16
+2025-01-08,Design,0.0,3
+2025-01-08,Digital Marketing,1948.6499999999999,17
+2025-01-08,Finance,518.7,20
+2025-01-08,Machine Learning,5.46,18
+2025-01-08,Marketing,0.0,13
+2025-01-08,Programming,1416.84,17
+2025-01-08,Project Management,3357.1,18
+2025-01-08,Web Development,170.99,14
+2025-01-15,Artificial Intelligence,4412.54,16
+2025-01-15,Business,4273.05,17
+2025-01-15,Cybersecurity,1182.78,14
+2025-01-15,Data Science,952.1800000000001,11
+2025-01-15,Design,552.74,11
+2025-01-15,Digital Marketing,921.75,11
+2025-01-15,Finance,626.4200000000001,21
+2025-01-15,Machine Learning,1.56,16
+2025-01-15,Marketing,0.0,14
+2025-01-15,Programming,1889.12,17
+2025-01-15,Project Management,2339.79,17
+2025-01-15,Web Development,247.74,16
+2025-01-22,Artificial Intelligence,2894.81,11
+2025-01-22,Business,3337.94,15
+2025-01-22,Cybersecurity,1577.04,14
+2025-01-22,Data Science,1551.32,17
+2025-01-22,Design,1658.22,21
+2025-01-22,Digital Marketing,1204.24,16
+2025-01-22,Finance,518.7,17
+2025-01-22,Machine Learning,2.34,18
+2025-01-22,Marketing,0.0,15
+2025-01-22,Programming,2361.3999999999996,16
+2025-01-22,Project Management,2020.0,12
+2025-01-22,Web Development,457.59000000000003,18
+2025-01-29,Artificial Intelligence,2676.2799999999997,15
+2025-01-29,Business,3093.86,9
+2025-01-29,Cybersecurity,1182.78,9
+2025-01-29,Data Science,1915.1,23
+2025-01-29,Design,1658.22,13
+2025-01-29,Digital Marketing,814.51,18
+2025-01-29,Finance,518.7,18
+2025-01-29,Machine Learning,2.34,12
+2025-01-29,Marketing,0.0,13
+2025-01-29,Programming,1416.84,13
+2025-01-29,Project Management,2705.2200000000003,11
+2025-01-29,Web Development,190.42000000000002,14
+2025-02-05,Artificial Intelligence,7254.59,23
+2025-02-05,Business,5086.75,22
+2025-02-05,Cybersecurity,1182.78,17
+2025-02-05,Data Science,2332.35,27
+2025-02-05,Design,1105.48,21
+2025-02-05,Digital Marketing,779.46,20
+2025-02-05,Finance,226.76,11
+2025-02-05,Machine Learning,3.12,12
+2025-02-05,Marketing,0.0,18
+2025-02-05,Programming,2361.3999999999996,10
+2025-02-05,Project Management,3003.9700000000003,22
+2025-02-05,Web Development,266.2,15
+2025-02-12,Artificial Intelligence,2323.22,13
+2025-02-12,Business,570.1,14
+2025-02-12,Cybersecurity,1182.78,20
+2025-02-12,Data Science,834.5,11
+2025-02-12,Design,552.74,10
+2025-02-12,Digital Marketing,1026.8999999999999,12
+2025-02-12,Finance,875.82,22
+2025-02-12,Machine Learning,0.78,16
+2025-02-12,Marketing,0.0,14
+2025-02-12,Programming,944.56,12
+2025-02-12,Project Management,2732.14,17
+2025-02-12,Web Development,361.41,19
+2025-02-19,Artificial Intelligence,5651.78,27
+2025-02-19,Business,2932.2,13
+2025-02-19,Cybersecurity,394.26,10
+2025-02-19,Data Science,770.29,11
+2025-02-19,Design,829.11,17
+2025-02-19,Digital Marketing,709.36,19
+2025-02-19,Finance,399.66,17
+2025-02-19,Machine Learning,1.56,13
+2025-02-19,Marketing,0.0,11
+2025-02-19,Programming,472.28,22
+2025-02-19,Project Management,1374.54,13
+2025-02-19,Web Development,170.99,11
+2025-02-26,Artificial Intelligence,5153.15,22
+2025-02-26,Business,3987.76,15
+2025-02-26,Cybersecurity,788.52,19
+2025-02-26,Data Science,2332.35,19
+2025-02-26,Design,1381.85,21
+2025-02-26,Digital Marketing,2478.58,24
+2025-02-26,Finance,821.96,19
+2025-02-26,Machine Learning,3.9000000000000004,17
+2025-02-26,Marketing,0.0,15
+2025-02-26,Programming,944.56,15
+2025-02-26,Project Management,5802.79,23
+2025-02-26,Web Development,704.36,29
+2025-03-05,Artificial Intelligence,5034.72,18
+2025-03-05,Business,3946.79,17
+2025-03-05,Cybersecurity,788.52,13
+2025-03-05,Data Science,1850.8899999999999,18
+2025-03-05,Design,552.74,10
+2025-03-05,Digital Marketing,389.73,16
+2025-03-05,Finance,399.66,16
+2025-03-05,Machine Learning,1.56,14
+2025-03-05,Marketing,0.0,8
+2025-03-05,Programming,944.56,19
+2025-03-05,Project Management,2686.5,13
+2025-03-05,Web Development,190.42000000000002,16
+2025-03-12,Artificial Intelligence,6937.57,26
+2025-03-12,Business,4272.81,22
+2025-03-12,Cybersecurity,394.26,14
+2025-03-12,Data Science,652.61,13
+2025-03-12,Design,1381.85,12
+2025-03-12,Digital Marketing,567.0699999999999,12
+2025-03-12,Finance,649.0600000000001,14
+2025-03-12,Machine Learning,3.12,12
+2025-03-12,Marketing,0.0,18
+2025-03-12,Programming,944.56,12
+2025-03-12,Project Management,4345.17,16
+2025-03-12,Web Development,246.77,17
+2025-03-19,Artificial Intelligence,3236.1,15
+2025-03-19,Business,4760.7300000000005,26
+2025-03-19,Cybersecurity,788.52,17
+2025-03-19,Data Science,1369.43,23
+2025-03-19,Design,0.0,12
+2025-03-19,Digital Marketing,1026.8999999999999,18
+2025-03-19,Finance,280.62,9
+2025-03-19,Machine Learning,5.46,15
+2025-03-19,Marketing,0.0,18
+2025-03-19,Programming,944.56,15
+2025-03-19,Project Management,2717.52,16
+2025-03-19,Web Development,418.73,17
+2025-03-26,Artificial Intelligence,4312.79,17
+2025-03-26,Business,1545.94,9
+2025-03-26,Cybersecurity,1182.78,9
+2025-03-26,Data Science,2214.67,19
+2025-03-26,Design,1381.85,16
+2025-03-26,Digital Marketing,956.8,15
+2025-03-26,Finance,226.76,8
+2025-03-26,Machine Learning,2.34,14
+2025-03-26,Marketing,0.0,10
+2025-03-26,Programming,472.28,9
+2025-03-26,Project Management,2377.23,12
+2025-03-26,Web Development,418.73,15
+2025-04-02,Artificial Intelligence,3801.22,15
+2025-04-02,Business,3705.17,23
+2025-04-02,Cybersecurity,1182.78,18
+2025-04-02,Data Science,2150.46,22
+2025-04-02,Design,552.74,16
+2025-04-02,Digital Marketing,1523.87,18
+2025-04-02,Finance,388.34000000000003,20
+2025-04-02,Machine Learning,3.12,15
+2025-04-02,Marketing,0.0,8
+2025-04-02,Programming,944.56,11
+2025-04-02,Project Management,2377.23,13
+2025-04-02,Web Development,228.31,16
+2025-04-09,Artificial Intelligence,4532.49,15
+2025-04-09,Business,3743.92,14
+2025-04-09,Cybersecurity,1577.04,15
+2025-04-09,Data Science,2631.92,19
+2025-04-09,Design,1105.48,24
+2025-04-09,Digital Marketing,567.0699999999999,12
+2025-04-09,Finance,334.48,10
+2025-04-09,Machine Learning,0.78,17
+2025-04-09,Marketing,0.0,17
+2025-04-09,Programming,2833.68,18
+2025-04-09,Project Management,3056.0299999999997,16
+2025-04-09,Web Development,305.06,15
+2025-04-16,Artificial Intelligence,3068.69,15
+2025-04-16,Business,4398.18,20
+2025-04-16,Cybersecurity,788.52,17
+2025-04-16,Data Science,2150.46,19
+2025-04-16,Design,829.11,12
+2025-04-16,Digital Marketing,602.12,9
+2025-04-16,Finance,226.76,17
+2025-04-16,Machine Learning,4.68,19
+2025-04-16,Marketing,0.0,12
+2025-04-16,Programming,472.28,12
+2025-04-16,Project Management,4441.09,18
+2025-04-16,Web Development,266.2,13
+2025-04-23,Artificial Intelligence,2819.42,10
+2025-04-23,Business,3946.79,16
+2025-04-23,Cybersecurity,1182.78,15
+2025-04-23,Data Science,534.9300000000001,15
+2025-04-23,Design,829.11,19
+2025-04-23,Digital Marketing,1488.82,23
+2025-04-23,Finance,756.78,22
+2025-04-23,Machine Learning,2.34,11
+2025-04-23,Marketing,0.0,18
+2025-04-23,Programming,1889.12,21
+2025-04-23,Project Management,4056.94,21
+2025-04-23,Web Development,267.17,16
+2025-04-30,Artificial Intelligence,3566.06,16
+2025-04-30,Business,3987.76,13
+2025-04-30,Cybersecurity,1577.04,18
+2025-04-30,Data Science,4001.35,27
+2025-04-30,Design,1658.22,16
+2025-04-30,Digital Marketing,1593.97,22
+2025-04-30,Finance,388.34000000000003,21
+2025-04-30,Machine Learning,3.12,17
+2025-04-30,Marketing,0.0,7
+2025-04-30,Programming,944.56,15
+2025-04-30,Project Management,4079.76,20
+2025-04-30,Web Development,438.16,19
+2025-05-07,Artificial Intelligence,1492.2,8
+2025-05-07,Business,3055.35,18
+2025-05-07,Cybersecurity,788.52,17
+2025-05-07,Data Science,1551.32,20
+2025-05-07,Design,552.74,16
+2025-05-07,Digital Marketing,1381.58,14
+2025-05-07,Finance,561.24,20
+2025-05-07,Machine Learning,1.56,10
+2025-05-07,Marketing,0.0,16
+2025-05-07,Programming,2833.68,14
+2025-05-07,Project Management,2362.61,17
+2025-05-07,Web Development,496.45,26
+2025-05-14,Artificial Intelligence,4228.5,17
+2025-05-14,Business,1181.17,9
+2025-05-14,Cybersecurity,788.52,15
+2025-05-14,Data Science,2032.78,17
+2025-05-14,Design,552.74,14
+2025-05-14,Digital Marketing,1558.92,13
+2025-05-14,Finance,399.66,14
+2025-05-14,Machine Learning,3.12,18
+2025-05-14,Marketing,0.0,18
+2025-05-14,Programming,2361.3999999999996,17
+2025-05-14,Project Management,3689.19,21
+2025-05-14,Web Development,208.88,10
+2025-05-21,Artificial Intelligence,3558.42,15
+2025-05-21,Business,1425.01,9
+2025-05-21,Cybersecurity,788.52,13
+2025-05-21,Data Science,1669.0,21
+2025-05-21,Design,829.11,15
+2025-05-21,Digital Marketing,921.75,13
+2025-05-21,Finance,518.7,13
+2025-05-21,Machine Learning,3.9000000000000004,26
+2025-05-21,Marketing,0.0,13
+2025-05-21,Programming,472.28,20
+2025-05-21,Project Management,3768.17,15
+2025-05-21,Web Development,341.98,16
+2025-05-28,Artificial Intelligence,3665.81,17
+2025-05-28,Business,3338.1800000000003,16
+2025-05-28,Cybersecurity,788.52,15
+2025-05-28,Data Science,117.68,6
+2025-05-28,Design,1105.48,18
+2025-05-28,Digital Marketing,1239.29,14
+2025-05-28,Finance,357.12,10
+2025-05-28,Machine Learning,3.12,15
+2025-05-28,Marketing,0.0,16
+2025-05-28,Programming,1416.84,13
+2025-05-28,Project Management,2366.71,10
+2025-05-28,Web Development,341.98,22
+2025-06-04,Artificial Intelligence,3495.97,17
+2025-06-04,Business,5818.75,22
+2025-06-04,Cybersecurity,1971.3,20
+2025-06-04,Data Science,1369.43,14
+2025-06-04,Design,829.11,24
+2025-06-04,Digital Marketing,814.51,15
+2025-06-04,Finance,745.46,16
+2025-06-04,Machine Learning,3.12,14
+2025-06-04,Marketing,0.0,17
+2025-06-04,Programming,1889.12,22
+2025-06-04,Project Management,4065.14,15
+2025-06-04,Web Development,476.05,16
+2025-06-11,Artificial Intelligence,3637.41,12
+2025-06-11,Business,4031.19,19
+2025-06-11,Cybersecurity,788.52,12
+2025-06-11,Data Science,1123.33,18
+2025-06-11,Design,552.74,15
+2025-06-11,Digital Marketing,1806.36,18
+2025-06-11,Finance,637.74,15
+2025-06-11,Machine Learning,0.78,12
+2025-06-11,Marketing,0.0,15
+2025-06-11,Programming,1416.84,18
+2025-06-11,Project Management,4403.65,18
+2025-06-11,Web Development,209.85,13
+2025-06-18,Artificial Intelligence,5045.32,16
+2025-06-18,Business,2442.06,14
+2025-06-18,Cybersecurity,1577.04,16
+2025-06-18,Data Science,1358.69,25
+2025-06-18,Design,1105.48,18
+2025-06-18,Digital Marketing,2658.0099999999998,23
+2025-06-18,Finance,875.82,17
+2025-06-18,Machine Learning,4.68,23
+2025-06-18,Marketing,0.0,24
+2025-06-18,Programming,944.56,13
+2025-06-18,Project Management,1683.81,10
+2025-06-18,Web Development,343.92,14
+2025-06-25,Artificial Intelligence,2742.77,15
+2025-06-25,Business,3823.6400000000003,15
+2025-06-25,Cybersecurity,1182.78,17
+2025-06-25,Data Science,1551.32,13
+2025-06-25,Design,1105.48,19
+2025-06-25,Digital Marketing,1134.1399999999999,20
+2025-06-25,Finance,1198.98,26
+2025-06-25,Machine Learning,3.12,19
+2025-06-25,Marketing,0.0,22
+2025-06-25,Programming,944.56,10
+2025-06-25,Project Management,2362.61,19
+2025-06-25,Web Development,495.48,18
+2025-07-02,Artificial Intelligence,4385.3099999999995,17
+2025-07-02,Business,2685.9,11
+2025-07-02,Cybersecurity,1577.04,15
+2025-07-02,Data Science,235.36,13
+2025-07-02,Design,276.37,12
+2025-07-02,Digital Marketing,779.46,8
+2025-07-02,Finance,799.32,25
+2025-07-02,Machine Learning,3.12,15
+2025-07-02,Marketing,0.0,6
+2025-07-02,Programming,1889.12,18
+2025-07-02,Project Management,2395.95,12
+2025-07-02,Web Development,266.2,16
+2025-07-09,Artificial Intelligence,4335.89,18
+2025-07-09,Business,5859.72,19
+2025-07-09,Cybersecurity,1182.78,17
+2025-07-09,Data Science,1369.43,23
+2025-07-09,Design,0.0,23
+2025-07-09,Digital Marketing,956.8,10
+2025-07-09,Finance,810.64,17
+2025-07-09,Machine Learning,2.34,14
+2025-07-09,Marketing,0.0,18
+2025-07-09,Programming,1416.84,24
+2025-07-09,Project Management,2680.08,13
+2025-07-09,Web Development,247.74,14
+2025-07-16,Artificial Intelligence,2424.58,12
+2025-07-16,Business,2811.27,14
+2025-07-16,Cybersecurity,0.0,14
+2025-07-16,Data Science,1487.1100000000001,19
+2025-07-16,Design,1105.48,20
+2025-07-16,Digital Marketing,637.17,12
+2025-07-16,Finance,952.32,17
+2025-07-16,Machine Learning,0.0,15
+2025-07-16,Marketing,0.0,18
+2025-07-16,Programming,472.28,11
+2025-07-16,Project Management,3712.01,17
+2025-07-16,Web Development,170.99,7
+2025-07-23,Artificial Intelligence,3316.79,15
+2025-07-23,Business,4924.85,19
+2025-07-23,Cybersecurity,788.52,22
+2025-07-23,Data Science,1786.68,26
+2025-07-23,Design,552.74,18
+2025-07-23,Digital Marketing,2905.45,24
+2025-07-23,Finance,161.57999999999998,18
+2025-07-23,Machine Learning,4.68,13
+2025-07-23,Marketing,0.0,15
+2025-07-23,Programming,944.56,16
+2025-07-23,Project Management,3051.93,17
+2025-07-23,Web Development,247.74,16
+2025-07-30,Artificial Intelligence,2493.5,14
+2025-07-30,Business,2685.9,13
+2025-07-30,Cybersecurity,394.26,17
+2025-07-30,Data Science,599.14,8
+2025-07-30,Design,552.74,7
+2025-07-30,Digital Marketing,886.7,17
+2025-07-30,Finance,172.9,13
+2025-07-30,Machine Learning,4.68,23
+2025-07-30,Marketing,0.0,7
+2025-07-30,Programming,1416.84,16
+2025-07-30,Project Management,4092.06,14
+2025-07-30,Web Development,247.74,15
+2025-08-06,Artificial Intelligence,3470.0,12
+2025-08-06,Business,1222.1399999999999,11
+2025-08-06,Cybersecurity,1971.3,26
+2025-08-06,Data Science,952.1800000000001,21
+2025-08-06,Design,1381.85,16
+2025-08-06,Digital Marketing,779.46,21
+2025-08-06,Finance,583.88,10
+2025-08-06,Machine Learning,2.34,20
+2025-08-06,Marketing,0.0,17
+2025-08-06,Programming,2361.3999999999996,19
+2025-08-06,Project Management,4446.97,22
+2025-08-06,Web Development,228.31,12
+2025-08-13,Artificial Intelligence,2583.09,16
+2025-08-13,Business,3417.9,19
+2025-08-13,Cybersecurity,1971.3,19
+2025-08-13,Data Science,952.1800000000001,15
+2025-08-13,Design,552.74,13
+2025-08-13,Digital Marketing,389.73,14
+2025-08-13,Finance,983.5400000000001,27
+2025-08-13,Machine Learning,1.56,18
+2025-08-13,Marketing,0.0,18
+2025-08-13,Programming,472.28,13
+2025-08-13,Project Management,3421.46,20
+2025-08-13,Web Development,457.59000000000003,23
+2025-08-20,Artificial Intelligence,3562.02,15
+2025-08-20,Business,2400.85,8
+2025-08-20,Cybersecurity,1182.78,10
+2025-08-20,Data Science,1915.1,15
+2025-08-20,Design,1658.22,20
+2025-08-20,Digital Marketing,956.8,12
+2025-08-20,Finance,983.5400000000001,20
+2025-08-20,Machine Learning,2.34,14
+2025-08-20,Marketing,0.0,17
+2025-08-20,Programming,1416.84,15
+2025-08-20,Project Management,3361.2,12
+2025-08-20,Web Development,342.95,18
+2025-08-27,Artificial Intelligence,2675.11,14
+2025-08-27,Business,1628.1200000000001,12
+2025-08-27,Cybersecurity,788.52,19
+2025-08-27,Data Science,1016.39,9
+2025-08-27,Design,552.74,15
+2025-08-27,Digital Marketing,956.8,11
+2025-08-27,Finance,464.84000000000003,13
+2025-08-27,Machine Learning,3.12,16
+2025-08-27,Marketing,0.0,22
+2025-08-27,Programming,1416.84,11
+2025-08-27,Project Management,1326.58,10
+2025-08-27,Web Development,246.77,14
+2025-09-03,Artificial Intelligence,5472.16,22
+2025-09-03,Business,2157.01,10
+2025-09-03,Cybersecurity,2365.56,23
+2025-09-03,Data Science,770.29,16
+2025-09-03,Design,829.11,13
+2025-09-03,Digital Marketing,1558.92,16
+2025-09-03,Finance,702.9200000000001,17
+2025-09-03,Machine Learning,2.34,17
+2025-09-03,Marketing,0.0,19
+2025-09-03,Programming,1416.84,20
+2025-09-03,Project Management,2701.12,15
+2025-09-03,Web Development,477.02,17
+2025-09-10,Artificial Intelligence,2301.29,9
+2025-09-10,Business,5492.7300000000005,18
+2025-09-10,Cybersecurity,0.0,9
+2025-09-10,Data Science,2567.71,24
+2025-09-10,Design,829.11,21
+2025-09-10,Digital Marketing,991.8499999999999,16
+2025-09-10,Finance,345.8,16
+2025-09-10,Machine Learning,3.12,17
+2025-09-10,Marketing,0.0,16
+2025-09-10,Programming,1889.12,11
+2025-09-10,Project Management,4065.14,18
+2025-09-10,Web Development,456.62,21
+2025-09-17,Artificial Intelligence,2499.97,11
+2025-09-17,Business,4763.1900000000005,22
+2025-09-17,Cybersecurity,1971.3,15
+2025-09-17,Data Science,2567.71,22
+2025-09-17,Design,276.37,16
+2025-09-17,Digital Marketing,1099.09,11
+2025-09-17,Finance,583.88,15
+2025-09-17,Machine Learning,0.78,22
+2025-09-17,Marketing,0.0,24
+2025-09-17,Programming,3778.24,16
+2025-09-17,Project Management,5176.05,20
+2025-09-17,Web Development,113.67,13
+2025-09-24,Artificial Intelligence,2474.0,8
+2025-09-24,Business,3378.91,15
+2025-09-24,Cybersecurity,1577.04,19
+2025-09-24,Data Science,2086.25,22
+2025-09-24,Design,552.74,14
+2025-09-24,Digital Marketing,1026.8999999999999,23
+2025-09-24,Finance,399.66,22
+2025-09-24,Machine Learning,4.68,24
+2025-09-24,Marketing,0.0,10
+2025-09-24,Programming,3305.96,19
+2025-09-24,Project Management,2404.15,12
+2025-09-24,Web Development,381.81,20
+2025-10-01,Artificial Intelligence,3725.83,14
+2025-10-01,Business,4069.94,17
+2025-10-01,Cybersecurity,1577.04,21
+2025-10-01,Data Science,1733.21,20
+2025-10-01,Design,829.11,15
+2025-10-01,Digital Marketing,424.78,9
+2025-10-01,Finance,280.62,9
+2025-10-01,Machine Learning,0.78,11
+2025-10-01,Marketing,0.0,20
+2025-10-01,Programming,944.56,16
+2025-10-01,Project Management,2713.42,13
+2025-10-01,Web Development,380.84000000000003,23
+2025-10-08,Artificial Intelligence,6895.44,23
+2025-10-08,Business,2929.98,12
+2025-10-08,Cybersecurity,0.0,16
+2025-10-08,Data Science,1016.39,13
+2025-10-08,Design,276.37,12
+2025-10-08,Digital Marketing,814.51,14
+2025-10-08,Finance,810.64,17
+2025-10-08,Machine Learning,3.9000000000000004,12
+2025-10-08,Marketing,0.0,14
+2025-10-08,Programming,1889.12,16
+2025-10-08,Project Management,2034.62,15
+2025-10-08,Web Development,190.42000000000002,9
+2025-10-15,Artificial Intelligence,1021.97,8
+2025-10-15,Business,5248.65,19
+2025-10-15,Cybersecurity,0.0,8
+2025-10-15,Data Science,1422.9,19
+2025-10-15,Design,1381.85,21
+2025-10-15,Digital Marketing,389.73,11
+2025-10-15,Finance,280.62,14
+2025-10-15,Machine Learning,1.56,15
+2025-10-15,Marketing,0.0,8
+2025-10-15,Programming,1416.84,9
+2025-10-15,Project Management,4382.61,17
+2025-10-15,Web Development,342.95,14
+2025-10-22,Artificial Intelligence,3545.39,11
+2025-10-22,Business,4316.0,18
+2025-10-22,Cybersecurity,394.26,10
+2025-10-22,Data Science,299.57,7
+2025-10-22,Design,829.11,13
+2025-10-22,Digital Marketing,814.51,13
+2025-10-22,Finance,507.38,22
+2025-10-22,Machine Learning,0.78,17
+2025-10-22,Marketing,0.0,18
+2025-10-22,Programming,1889.12,17
+2025-10-22,Project Management,3388.12,15
+2025-10-22,Web Development,209.85,14
+2025-10-29,Artificial Intelligence,2329.69,9
+2025-10-29,Business,3743.68,20
+2025-10-29,Cybersecurity,1182.78,13
+2025-10-29,Data Science,2022.04,18
+2025-10-29,Design,829.11,14
+2025-10-29,Digital Marketing,1239.29,16
+2025-10-29,Finance,788.0,19
+2025-10-29,Machine Learning,2.34,13
+2025-10-29,Marketing,0.0,16
+2025-10-29,Programming,944.56,16
+2025-10-29,Project Management,2053.34,14
+2025-10-29,Web Development,95.21000000000001,11
+2025-11-05,Artificial Intelligence,5397.21,22
+2025-11-05,Business,2847.8,15
+2025-11-05,Cybersecurity,2759.8199999999997,18
+2025-11-05,Data Science,2268.14,22
+2025-11-05,Design,829.11,23
+2025-11-05,Digital Marketing,1736.26,14
+2025-11-05,Finance,399.66,15
+2025-11-05,Machine Learning,0.78,9
+2025-11-05,Marketing,0.0,21
+2025-11-05,Programming,1889.12,12
+2025-11-05,Project Management,3722.53,15
+2025-11-05,Web Development,494.51,19
+2025-11-12,Artificial Intelligence,4734.7699999999995,17
+2025-11-12,Business,3784.89,21
+2025-11-12,Cybersecurity,1182.78,23
+2025-11-12,Data Science,1369.43,14
+2025-11-12,Design,1381.85,21
+2025-11-12,Digital Marketing,991.8499999999999,17
+2025-11-12,Finance,453.52,17
+2025-11-12,Machine Learning,1.56,15
+2025-11-12,Marketing,0.0,21
+2025-11-12,Programming,2361.3999999999996,20
+2025-11-12,Project Management,4065.14,19
+2025-11-12,Web Development,342.95,14
+2025-11-19,Artificial Intelligence,4298.59,17
+2025-11-19,Business,2077.29,11
+2025-11-19,Cybersecurity,1577.04,11
+2025-11-19,Data Science,770.29,14
+2025-11-19,Design,552.74,10
+2025-11-19,Digital Marketing,1381.58,20
+2025-11-19,Finance,518.7,19
+2025-11-19,Machine Learning,2.34,18
+2025-11-19,Marketing,0.0,17
+2025-11-19,Programming,472.28,19
+2025-11-19,Project Management,4061.04,18
+2025-11-19,Web Development,190.42000000000002,16
+2025-11-26,Artificial Intelligence,6458.0,25
+2025-11-26,Business,3258.22,15
+2025-11-26,Cybersecurity,2365.56,18
+2025-11-26,Data Science,1733.21,19
+2025-11-26,Design,552.74,15
+2025-11-26,Digital Marketing,744.41,18
+2025-11-26,Finance,464.84000000000003,13
+2025-11-26,Machine Learning,0.78,15
+2025-11-26,Marketing,0.0,15
+2025-11-26,Programming,944.56,17
+2025-11-26,Project Management,4353.37,20
+2025-11-26,Web Development,380.84000000000003,13
+2025-12-03,Artificial Intelligence,3656.91,18
+2025-12-03,Business,4478.14,20
+2025-12-03,Cybersecurity,1971.3,18
+2025-12-03,Data Science,1786.68,19
+2025-12-03,Design,0.0,17
+2025-12-03,Digital Marketing,602.12,16
+2025-12-03,Finance,410.98,16
+2025-12-03,Machine Learning,3.9000000000000004,12
+2025-12-03,Marketing,0.0,15
+2025-12-03,Programming,1889.12,15
+2025-12-03,Project Management,3737.15,16
+2025-12-03,Web Development,438.16,20
+2025-12-10,Artificial Intelligence,4725.43,15
+2025-12-10,Business,1710.06,7
+2025-12-10,Cybersecurity,1577.04,15
+2025-12-10,Data Science,1369.43,22
+2025-12-10,Design,1105.48,22
+2025-12-10,Digital Marketing,212.39,7
+2025-12-10,Finance,702.9200000000001,17
+2025-12-10,Machine Learning,0.0,12
+2025-12-10,Marketing,0.0,18
+2025-12-10,Programming,944.56,12
+2025-12-10,Project Management,2694.7,17
+2025-12-10,Web Development,476.05,22
+2025-12-17,Artificial Intelligence,2903.71,18
+2025-12-17,Business,4231.84,13
+2025-12-17,Cybersecurity,788.52,16
+2025-12-17,Data Science,534.9300000000001,13
+2025-12-17,Design,1105.48,16
+2025-12-17,Digital Marketing,779.46,12
+2025-12-17,Finance,280.62,17
+2025-12-17,Machine Learning,2.34,15
+2025-12-17,Marketing,0.0,13
+2025-12-17,Programming,1416.84,16
+2025-12-17,Project Management,3402.74,16
+2025-12-17,Web Development,380.84000000000003,17
+2025-12-24,Artificial Intelligence,2745.2,11
+2025-12-24,Business,3582.02,21
+2025-12-24,Cybersecurity,788.52,14
+2025-12-24,Data Science,1251.75,18
+2025-12-24,Design,1105.48,17
+2025-12-24,Digital Marketing,779.46,19
+2025-12-24,Finance,637.74,15
+2025-12-24,Machine Learning,2.34,19
+2025-12-24,Marketing,0.0,11
+2025-12-24,Programming,944.56,12
+2025-12-24,Project Management,3747.67,13
+2025-12-24,Web Development,305.06,14

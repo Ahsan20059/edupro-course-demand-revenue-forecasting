@@ -1,0 +1,1261 @@
+Week,CourseCategory,Horizon,Target,Model,Period,Actual,Predicted
+2025-10-22,Artificial Intelligence,1,Demand,Historical weekly mean,Test,11.0,15.857142857142858
+2025-10-22,Artificial Intelligence,1,Demand,Lasso α=0.1,Test,11.0,15.9926769731489
+2025-10-22,Artificial Intelligence,1,Demand,Previous week,Test,11.0,8.0
+2025-10-22,Artificial Intelligence,1,Revenue,Historical weekly mean,Test,3545.39,3856.089761904761
+2025-10-22,Artificial Intelligence,1,Revenue,Previous week,Test,3545.39,1021.97
+2025-10-22,Artificial Intelligence,1,Revenue,Random forest depth 9,Test,3545.39,3546.010885153286
+2025-10-22,Business,1,Demand,Historical weekly mean,Test,18.0,16.0
+2025-10-22,Business,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-10-22,Business,1,Demand,Previous week,Test,18.0,19.0
+2025-10-22,Business,1,Revenue,Historical weekly mean,Test,4316.0,3511.8485714285716
+2025-10-22,Business,1,Revenue,Previous week,Test,4316.0,5248.65
+2025-10-22,Business,1,Revenue,Random forest depth 9,Test,4316.0,3338.0042953642787
+2025-10-22,Cybersecurity,1,Demand,Historical weekly mean,Test,10.0,15.785714285714285
+2025-10-22,Cybersecurity,1,Demand,Lasso α=0.1,Test,10.0,15.9926769731489
+2025-10-22,Cybersecurity,1,Demand,Previous week,Test,10.0,8.0
+2025-10-22,Cybersecurity,1,Revenue,Historical weekly mean,Test,394.26,1060.7471428571428
+2025-10-22,Cybersecurity,1,Revenue,Previous week,Test,394.26,0.0
+2025-10-22,Cybersecurity,1,Revenue,Random forest depth 9,Test,394.26,1171.4036327309557
+2025-10-22,Data Science,1,Demand,Historical weekly mean,Test,7.0,17.857142857142858
+2025-10-22,Data Science,1,Demand,Lasso α=0.1,Test,7.0,15.9926769731489
+2025-10-22,Data Science,1,Demand,Previous week,Test,7.0,19.0
+2025-10-22,Data Science,1,Revenue,Historical weekly mean,Test,299.57,1515.4011904761905
+2025-10-22,Data Science,1,Revenue,Previous week,Test,299.57,1422.9
+2025-10-22,Data Science,1,Revenue,Random forest depth 9,Test,299.57,1168.9414290516656
+2025-10-22,Design,1,Demand,Historical weekly mean,Test,13.0,15.839285714285715
+2025-10-22,Design,1,Demand,Lasso α=0.1,Test,13.0,15.9926769731489
+2025-10-22,Design,1,Demand,Previous week,Test,13.0,21.0
+2025-10-22,Design,1,Revenue,Historical weekly mean,Test,829.11,829.11
+2025-10-22,Design,1,Revenue,Previous week,Test,829.11,1381.85
+2025-10-22,Design,1,Revenue,Random forest depth 9,Test,829.11,866.5518877360588
+2025-10-22,Digital Marketing,1,Demand,Historical weekly mean,Test,13.0,15.619047619047619
+2025-10-22,Digital Marketing,1,Demand,Lasso α=0.1,Test,13.0,15.9926769731489
+2025-10-22,Digital Marketing,1,Demand,Previous week,Test,13.0,11.0
+2025-10-22,Digital Marketing,1,Revenue,Historical weekly mean,Test,814.51,1118.5711904761904
+2025-10-22,Digital Marketing,1,Revenue,Previous week,Test,814.51,389.73
+2025-10-22,Digital Marketing,1,Revenue,Random forest depth 9,Test,814.51,1214.280387703163
+2025-10-22,Finance,1,Demand,Historical weekly mean,Test,22.0,16.523809523809526
+2025-10-22,Finance,1,Demand,Lasso α=0.1,Test,22.0,15.9926769731489
+2025-10-22,Finance,1,Demand,Previous week,Test,22.0,14.0
+2025-10-22,Finance,1,Revenue,Historical weekly mean,Test,507.38,546.2342857142858
+2025-10-22,Finance,1,Revenue,Previous week,Test,507.38,280.62
+2025-10-22,Finance,1,Revenue,Random forest depth 9,Test,507.38,452.43698145218144
+2025-10-22,Machine Learning,1,Demand,Historical weekly mean,Test,17.0,16.047619047619047
+2025-10-22,Machine Learning,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-10-22,Machine Learning,1,Demand,Previous week,Test,17.0,15.0
+2025-10-22,Machine Learning,1,Revenue,Historical weekly mean,Test,0.78,2.767142857142857
+2025-10-22,Machine Learning,1,Revenue,Previous week,Test,0.78,1.56
+2025-10-22,Machine Learning,1,Revenue,Random forest depth 9,Test,0.78,3.0883148669538087
+2025-10-22,Marketing,1,Demand,Historical weekly mean,Test,18.0,15.261904761904763
+2025-10-22,Marketing,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-10-22,Marketing,1,Demand,Previous week,Test,18.0,8.0
+2025-10-22,Marketing,1,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-10-22,Marketing,1,Revenue,Previous week,Test,0.0,0.0
+2025-10-22,Marketing,1,Revenue,Random forest depth 9,Test,0.0,0.0
+2025-10-22,Programming,1,Demand,Historical weekly mean,Test,17.0,15.476190476190476
+2025-10-22,Programming,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-10-22,Programming,1,Demand,Previous week,Test,17.0,9.0
+2025-10-22,Programming,1,Revenue,Historical weekly mean,Test,1889.12,1518.042857142857
+2025-10-22,Programming,1,Revenue,Previous week,Test,1889.12,1416.84
+2025-10-22,Programming,1,Revenue,Random forest depth 9,Test,1889.12,1719.5988808114885
+2025-10-22,Project Management,1,Demand,Historical weekly mean,Test,15.0,15.857142857142858
+2025-10-22,Project Management,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-10-22,Project Management,1,Demand,Previous week,Test,15.0,17.0
+2025-10-22,Project Management,1,Revenue,Historical weekly mean,Test,3388.12,3187.557380952381
+2025-10-22,Project Management,1,Revenue,Previous week,Test,3388.12,4382.61
+2025-10-22,Project Management,1,Revenue,Random forest depth 9,Test,3388.12,3441.582376964837
+2025-10-22,Web Development,1,Demand,Historical weekly mean,Test,14.0,16.285714285714285
+2025-10-22,Web Development,1,Demand,Lasso α=0.1,Test,14.0,15.9926769731489
+2025-10-22,Web Development,1,Demand,Previous week,Test,14.0,14.0
+2025-10-22,Web Development,1,Revenue,Historical weekly mean,Test,209.85000000000002,318.2919047619048
+2025-10-22,Web Development,1,Revenue,Previous week,Test,209.85000000000002,342.95
+2025-10-22,Web Development,1,Revenue,Random forest depth 9,Test,209.85000000000002,293.3317062162124
+2025-10-29,Artificial Intelligence,1,Demand,Historical weekly mean,Test,9.0,15.74418604651163
+2025-10-29,Artificial Intelligence,1,Demand,Lasso α=0.1,Test,9.0,15.9926769731489
+2025-10-29,Artificial Intelligence,1,Demand,Previous week,Test,9.0,11.0
+2025-10-29,Artificial Intelligence,1,Revenue,Historical weekly mean,Test,2329.69,3848.8641860465113
+2025-10-29,Artificial Intelligence,1,Revenue,Previous week,Test,2329.69,3545.39
+2025-10-29,Artificial Intelligence,1,Revenue,Random forest depth 9,Test,2329.69,3730.7078346319086
+2025-10-29,Artificial Intelligence,2,Demand,Historical weekly mean,Test,9.0,15.857142857142858
+2025-10-29,Artificial Intelligence,2,Demand,Lasso α=0.1,Test,9.0,15.98415346121768
+2025-10-29,Artificial Intelligence,2,Demand,Previous week,Test,9.0,8.0
+2025-10-29,Artificial Intelligence,2,Revenue,Historical weekly mean,Test,2329.69,3856.089761904761
+2025-10-29,Artificial Intelligence,2,Revenue,Previous week,Test,2329.69,1021.97
+2025-10-29,Business,1,Demand,Historical weekly mean,Test,20.0,16.046511627906977
+2025-10-29,Business,1,Demand,Lasso α=0.1,Test,20.0,15.9926769731489
+2025-10-29,Business,1,Demand,Previous week,Test,20.0,18.0
+2025-10-29,Business,1,Revenue,Historical weekly mean,Test,3743.68,3530.5497674418607
+2025-10-29,Business,1,Revenue,Previous week,Test,3743.68,4316.0
+2025-10-29,Business,1,Revenue,Random forest depth 9,Test,3743.68,3842.0510322968803
+2025-10-29,Business,2,Demand,Historical weekly mean,Test,20.0,16.0
+2025-10-29,Business,2,Demand,Lasso α=0.1,Test,20.0,15.98415346121768
+2025-10-29,Business,2,Demand,Previous week,Test,20.0,19.0
+2025-10-29,Business,2,Revenue,Historical weekly mean,Test,3743.68,3511.8485714285716
+2025-10-29,Business,2,Revenue,Previous week,Test,3743.68,5248.65
+2025-10-29,Cybersecurity,1,Demand,Historical weekly mean,Test,13.0,15.651162790697674
+2025-10-29,Cybersecurity,1,Demand,Lasso α=0.1,Test,13.0,15.9926769731489
+2025-10-29,Cybersecurity,1,Demand,Previous week,Test,13.0,10.0
+2025-10-29,Cybersecurity,1,Revenue,Historical weekly mean,Test,1182.78,1045.2474418604652
+2025-10-29,Cybersecurity,1,Revenue,Previous week,Test,1182.78,394.26
+2025-10-29,Cybersecurity,1,Revenue,Random forest depth 9,Test,1182.78,1222.660148198907
+2025-10-29,Cybersecurity,2,Demand,Historical weekly mean,Test,13.0,15.785714285714285
+2025-10-29,Cybersecurity,2,Demand,Lasso α=0.1,Test,13.0,15.98415346121768
+2025-10-29,Cybersecurity,2,Demand,Previous week,Test,13.0,8.0
+2025-10-29,Cybersecurity,2,Revenue,Historical weekly mean,Test,1182.78,1060.7471428571428
+2025-10-29,Cybersecurity,2,Revenue,Previous week,Test,1182.78,0.0
+2025-10-29,Data Science,1,Demand,Historical weekly mean,Test,18.0,17.604651162790695
+2025-10-29,Data Science,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-10-29,Data Science,1,Demand,Previous week,Test,18.0,7.0
+2025-10-29,Data Science,1,Revenue,Historical weekly mean,Test,2022.04,1487.1260465116277
+2025-10-29,Data Science,1,Revenue,Previous week,Test,2022.04,299.57
+2025-10-29,Data Science,1,Revenue,Random forest depth 9,Test,2022.04,1372.9400619513951
+2025-10-29,Data Science,2,Demand,Historical weekly mean,Test,18.0,17.857142857142858
+2025-10-29,Data Science,2,Demand,Lasso α=0.1,Test,18.0,15.98415346121768
+2025-10-29,Data Science,2,Demand,Previous week,Test,18.0,19.0
+2025-10-29,Data Science,2,Revenue,Historical weekly mean,Test,2022.04,1515.4011904761905
+2025-10-29,Data Science,2,Revenue,Previous week,Test,2022.04,1422.9
+2025-10-29,Design,1,Demand,Historical weekly mean,Test,14.0,15.770845150311969
+2025-10-29,Design,1,Demand,Lasso α=0.1,Test,14.0,15.9926769731489
+2025-10-29,Design,1,Demand,Previous week,Test,14.0,13.0
+2025-10-29,Design,1,Revenue,Historical weekly mean,Test,829.11,829.1100000000001
+2025-10-29,Design,1,Revenue,Previous week,Test,829.11,829.11
+2025-10-29,Design,1,Revenue,Random forest depth 9,Test,829.11,760.0691995850847
+2025-10-29,Design,2,Demand,Historical weekly mean,Test,14.0,15.839285714285715
+2025-10-29,Design,2,Demand,Lasso α=0.1,Test,14.0,15.98415346121768
+2025-10-29,Design,2,Demand,Previous week,Test,14.0,21.0
+2025-10-29,Design,2,Revenue,Historical weekly mean,Test,829.11,829.11
+2025-10-29,Design,2,Revenue,Previous week,Test,829.11,1381.85
+2025-10-29,Digital Marketing,1,Demand,Historical weekly mean,Test,16.0,15.55813953488372
+2025-10-29,Digital Marketing,1,Demand,Lasso α=0.1,Test,16.0,15.9926769731489
+2025-10-29,Digital Marketing,1,Demand,Previous week,Test,16.0,13.0
+2025-10-29,Digital Marketing,1,Revenue,Historical weekly mean,Test,1239.2899999999997,1111.5
+2025-10-29,Digital Marketing,1,Revenue,Previous week,Test,1239.2899999999997,814.51
+2025-10-29,Digital Marketing,1,Revenue,Random forest depth 9,Test,1239.2899999999997,1208.288595913731
+2025-10-29,Digital Marketing,2,Demand,Historical weekly mean,Test,16.0,15.619047619047619
+2025-10-29,Digital Marketing,2,Demand,Lasso α=0.1,Test,16.0,15.98415346121768
+2025-10-29,Digital Marketing,2,Demand,Previous week,Test,16.0,11.0
+2025-10-29,Digital Marketing,2,Revenue,Historical weekly mean,Test,1239.2899999999997,1118.5711904761904
+2025-10-29,Digital Marketing,2,Revenue,Previous week,Test,1239.2899999999997,389.73
+2025-10-29,Finance,1,Demand,Historical weekly mean,Test,19.0,16.651162790697676
+2025-10-29,Finance,1,Demand,Lasso α=0.1,Test,19.0,15.9926769731489
+2025-10-29,Finance,1,Demand,Previous week,Test,19.0,22.0
+2025-10-29,Finance,1,Revenue,Historical weekly mean,Test,788.0,545.3306976744186
+2025-10-29,Finance,1,Revenue,Previous week,Test,788.0,507.38
+2025-10-29,Finance,1,Revenue,Random forest depth 9,Test,788.0,439.8837691691676
+2025-10-29,Finance,2,Demand,Historical weekly mean,Test,19.0,16.523809523809526
+2025-10-29,Finance,2,Demand,Lasso α=0.1,Test,19.0,15.98415346121768
+2025-10-29,Finance,2,Demand,Previous week,Test,19.0,14.0
+2025-10-29,Finance,2,Revenue,Historical weekly mean,Test,788.0,546.2342857142858
+2025-10-29,Finance,2,Revenue,Previous week,Test,788.0,280.62
+2025-10-29,Machine Learning,1,Demand,Historical weekly mean,Test,13.0,16.069767441860463
+2025-10-29,Machine Learning,1,Demand,Lasso α=0.1,Test,13.0,15.9926769731489
+2025-10-29,Machine Learning,1,Demand,Previous week,Test,13.0,17.0
+2025-10-29,Machine Learning,1,Revenue,Historical weekly mean,Test,2.34,2.7209302325581395
+2025-10-29,Machine Learning,1,Revenue,Previous week,Test,2.34,0.78
+2025-10-29,Machine Learning,1,Revenue,Random forest depth 9,Test,2.34,3.1211802709182654
+2025-10-29,Machine Learning,2,Demand,Historical weekly mean,Test,13.0,16.047619047619047
+2025-10-29,Machine Learning,2,Demand,Lasso α=0.1,Test,13.0,15.98415346121768
+2025-10-29,Machine Learning,2,Demand,Previous week,Test,13.0,15.0
+2025-10-29,Machine Learning,2,Revenue,Historical weekly mean,Test,2.34,2.767142857142857
+2025-10-29,Machine Learning,2,Revenue,Previous week,Test,2.34,1.56
+2025-10-29,Marketing,1,Demand,Historical weekly mean,Test,16.0,15.325581395348838
+2025-10-29,Marketing,1,Demand,Lasso α=0.1,Test,16.0,15.9926769731489
+2025-10-29,Marketing,1,Demand,Previous week,Test,16.0,18.0
+2025-10-29,Marketing,1,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-10-29,Marketing,1,Revenue,Previous week,Test,0.0,0.0
+2025-10-29,Marketing,1,Revenue,Random forest depth 9,Test,0.0,0.0
+2025-10-29,Marketing,2,Demand,Historical weekly mean,Test,16.0,15.261904761904763
+2025-10-29,Marketing,2,Demand,Lasso α=0.1,Test,16.0,15.98415346121768
+2025-10-29,Marketing,2,Demand,Previous week,Test,16.0,8.0
+2025-10-29,Marketing,2,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-10-29,Marketing,2,Revenue,Previous week,Test,0.0,0.0
+2025-10-29,Programming,1,Demand,Historical weekly mean,Test,16.0,15.511627906976743
+2025-10-29,Programming,1,Demand,Lasso α=0.1,Test,16.0,15.9926769731489
+2025-10-29,Programming,1,Demand,Previous week,Test,16.0,17.0
+2025-10-29,Programming,1,Revenue,Historical weekly mean,Test,944.56,1526.6725581395349
+2025-10-29,Programming,1,Revenue,Previous week,Test,944.56,1889.12
+2025-10-29,Programming,1,Revenue,Random forest depth 9,Test,944.56,1779.8874030509814
+2025-10-29,Programming,2,Demand,Historical weekly mean,Test,16.0,15.476190476190476
+2025-10-29,Programming,2,Demand,Lasso α=0.1,Test,16.0,15.98415346121768
+2025-10-29,Programming,2,Demand,Previous week,Test,16.0,9.0
+2025-10-29,Programming,2,Revenue,Historical weekly mean,Test,944.56,1518.042857142857
+2025-10-29,Programming,2,Revenue,Previous week,Test,944.56,1416.84
+2025-10-29,Project Management,1,Demand,Historical weekly mean,Test,14.0,15.837209302325581
+2025-10-29,Project Management,1,Demand,Lasso α=0.1,Test,14.0,15.9926769731489
+2025-10-29,Project Management,1,Demand,Previous week,Test,14.0,15.0
+2025-10-29,Project Management,1,Revenue,Historical weekly mean,Test,2053.34,3192.2216279069767
+2025-10-29,Project Management,1,Revenue,Previous week,Test,2053.34,3388.12
+2025-10-29,Project Management,1,Revenue,Random forest depth 9,Test,2053.34,3093.199178915219
+2025-10-29,Project Management,2,Demand,Historical weekly mean,Test,14.0,15.857142857142858
+2025-10-29,Project Management,2,Demand,Lasso α=0.1,Test,14.0,15.98415346121768
+2025-10-29,Project Management,2,Demand,Previous week,Test,14.0,17.0
+2025-10-29,Project Management,2,Revenue,Historical weekly mean,Test,2053.34,3187.557380952381
+2025-10-29,Project Management,2,Revenue,Previous week,Test,2053.34,4382.61
+2025-10-29,Web Development,1,Demand,Historical weekly mean,Test,11.0,16.232558139534884
+2025-10-29,Web Development,1,Demand,Lasso α=0.1,Test,11.0,15.9926769731489
+2025-10-29,Web Development,1,Demand,Previous week,Test,11.0,14.0
+2025-10-29,Web Development,1,Revenue,Historical weekly mean,Test,95.21000000000001,315.77
+2025-10-29,Web Development,1,Revenue,Previous week,Test,95.21000000000001,209.85000000000002
+2025-10-29,Web Development,1,Revenue,Random forest depth 9,Test,95.21000000000001,313.72751228739645
+2025-10-29,Web Development,2,Demand,Historical weekly mean,Test,11.0,16.285714285714285
+2025-10-29,Web Development,2,Demand,Lasso α=0.1,Test,11.0,15.98415346121768
+2025-10-29,Web Development,2,Demand,Previous week,Test,11.0,14.0
+2025-10-29,Web Development,2,Revenue,Historical weekly mean,Test,95.21000000000001,318.2919047619048
+2025-10-29,Web Development,2,Revenue,Previous week,Test,95.21000000000001,342.95
+2025-11-05,Artificial Intelligence,1,Demand,Historical weekly mean,Test,22.0,15.590909090909092
+2025-11-05,Artificial Intelligence,1,Demand,Lasso α=0.1,Test,22.0,15.9926769731489
+2025-11-05,Artificial Intelligence,1,Demand,Previous week,Test,22.0,9.0
+2025-11-05,Artificial Intelligence,1,Revenue,Historical weekly mean,Test,5397.21,3814.3374999999996
+2025-11-05,Artificial Intelligence,1,Revenue,Previous week,Test,5397.21,2329.69
+2025-11-05,Artificial Intelligence,1,Revenue,Random forest depth 9,Test,5397.21,3839.7452561463724
+2025-11-05,Artificial Intelligence,2,Demand,Historical weekly mean,Test,22.0,15.74418604651163
+2025-11-05,Artificial Intelligence,2,Demand,Lasso α=0.1,Test,22.0,15.98415346121768
+2025-11-05,Artificial Intelligence,2,Demand,Previous week,Test,22.0,11.0
+2025-11-05,Artificial Intelligence,2,Revenue,Historical weekly mean,Test,5397.21,3848.8641860465113
+2025-11-05,Artificial Intelligence,2,Revenue,Previous week,Test,5397.21,3545.39
+2025-11-05,Business,1,Demand,Historical weekly mean,Test,15.0,16.136363636363637
+2025-11-05,Business,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-11-05,Business,1,Demand,Previous week,Test,15.0,20.0
+2025-11-05,Business,1,Revenue,Historical weekly mean,Test,2847.8,3535.3936363636362
+2025-11-05,Business,1,Revenue,Previous week,Test,2847.8,3743.68
+2025-11-05,Business,1,Revenue,Random forest depth 9,Test,2847.8,3372.4294654875307
+2025-11-05,Business,2,Demand,Historical weekly mean,Test,15.0,16.046511627906977
+2025-11-05,Business,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-11-05,Business,2,Demand,Previous week,Test,15.0,18.0
+2025-11-05,Business,2,Revenue,Historical weekly mean,Test,2847.8,3530.5497674418607
+2025-11-05,Business,2,Revenue,Previous week,Test,2847.8,4316.0
+2025-11-05,Cybersecurity,1,Demand,Historical weekly mean,Test,18.0,15.59090909090909
+2025-11-05,Cybersecurity,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-11-05,Cybersecurity,1,Demand,Previous week,Test,18.0,13.0
+2025-11-05,Cybersecurity,1,Revenue,Historical weekly mean,Test,2759.8199999999997,1048.3731818181818
+2025-11-05,Cybersecurity,1,Revenue,Previous week,Test,2759.8199999999997,1182.78
+2025-11-05,Cybersecurity,1,Revenue,Random forest depth 9,Test,2759.8199999999997,1375.7428115447872
+2025-11-05,Cybersecurity,2,Demand,Historical weekly mean,Test,18.0,15.651162790697674
+2025-11-05,Cybersecurity,2,Demand,Lasso α=0.1,Test,18.0,15.98415346121768
+2025-11-05,Cybersecurity,2,Demand,Previous week,Test,18.0,10.0
+2025-11-05,Cybersecurity,2,Revenue,Historical weekly mean,Test,2759.8199999999997,1045.2474418604652
+2025-11-05,Cybersecurity,2,Revenue,Previous week,Test,2759.8199999999997,394.26
+2025-11-05,Data Science,1,Demand,Historical weekly mean,Test,22.0,17.613636363636363
+2025-11-05,Data Science,1,Demand,Lasso α=0.1,Test,22.0,15.9926769731489
+2025-11-05,Data Science,1,Demand,Previous week,Test,22.0,18.0
+2025-11-05,Data Science,1,Revenue,Historical weekly mean,Test,2268.1400000000003,1499.283181818182
+2025-11-05,Data Science,1,Revenue,Previous week,Test,2268.1400000000003,2022.04
+2025-11-05,Data Science,1,Revenue,Random forest depth 9,Test,2268.1400000000003,1379.8590593051645
+2025-11-05,Data Science,2,Demand,Historical weekly mean,Test,22.0,17.604651162790695
+2025-11-05,Data Science,2,Demand,Lasso α=0.1,Test,22.0,15.98415346121768
+2025-11-05,Data Science,2,Demand,Previous week,Test,22.0,7.0
+2025-11-05,Data Science,2,Revenue,Historical weekly mean,Test,2268.1400000000003,1487.1260465116277
+2025-11-05,Data Science,2,Revenue,Previous week,Test,2268.1400000000003,299.57
+2025-11-05,Design,1,Demand,Historical weekly mean,Test,23.0,15.73051948051948
+2025-11-05,Design,1,Demand,Lasso α=0.1,Test,23.0,15.9926769731489
+2025-11-05,Design,1,Demand,Previous week,Test,23.0,14.0
+2025-11-05,Design,1,Revenue,Historical weekly mean,Test,829.11,829.1099999999999
+2025-11-05,Design,1,Revenue,Previous week,Test,829.11,829.11
+2025-11-05,Design,1,Revenue,Random forest depth 9,Test,829.11,762.4668897452677
+2025-11-05,Design,2,Demand,Historical weekly mean,Test,23.0,15.770845150311969
+2025-11-05,Design,2,Demand,Lasso α=0.1,Test,23.0,15.98415346121768
+2025-11-05,Design,2,Demand,Previous week,Test,23.0,13.0
+2025-11-05,Design,2,Revenue,Historical weekly mean,Test,829.11,829.1100000000001
+2025-11-05,Design,2,Revenue,Previous week,Test,829.11,829.11
+2025-11-05,Digital Marketing,1,Demand,Historical weekly mean,Test,14.0,15.568181818181818
+2025-11-05,Digital Marketing,1,Demand,Lasso α=0.1,Test,14.0,15.9926769731489
+2025-11-05,Digital Marketing,1,Demand,Previous week,Test,14.0,16.0
+2025-11-05,Digital Marketing,1,Revenue,Historical weekly mean,Test,1736.26,1114.404318181818
+2025-11-05,Digital Marketing,1,Revenue,Previous week,Test,1736.26,1239.2899999999997
+2025-11-05,Digital Marketing,1,Revenue,Random forest depth 9,Test,1736.26,1061.12609151076
+2025-11-05,Digital Marketing,2,Demand,Historical weekly mean,Test,14.0,15.55813953488372
+2025-11-05,Digital Marketing,2,Demand,Lasso α=0.1,Test,14.0,15.98415346121768
+2025-11-05,Digital Marketing,2,Demand,Previous week,Test,14.0,13.0
+2025-11-05,Digital Marketing,2,Revenue,Historical weekly mean,Test,1736.26,1111.5
+2025-11-05,Digital Marketing,2,Revenue,Previous week,Test,1736.26,814.51
+2025-11-05,Finance,1,Demand,Historical weekly mean,Test,15.0,16.704545454545453
+2025-11-05,Finance,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-11-05,Finance,1,Demand,Previous week,Test,15.0,19.0
+2025-11-05,Finance,1,Revenue,Historical weekly mean,Test,399.65999999999997,550.8459090909091
+2025-11-05,Finance,1,Revenue,Previous week,Test,399.65999999999997,788.0
+2025-11-05,Finance,1,Revenue,Random forest depth 9,Test,399.65999999999997,471.59378297804386
+2025-11-05,Finance,2,Demand,Historical weekly mean,Test,15.0,16.651162790697676
+2025-11-05,Finance,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-11-05,Finance,2,Demand,Previous week,Test,15.0,22.0
+2025-11-05,Finance,2,Revenue,Historical weekly mean,Test,399.65999999999997,545.3306976744186
+2025-11-05,Finance,2,Revenue,Previous week,Test,399.65999999999997,507.38
+2025-11-05,Machine Learning,1,Demand,Historical weekly mean,Test,9.0,16.0
+2025-11-05,Machine Learning,1,Demand,Lasso α=0.1,Test,9.0,15.9926769731489
+2025-11-05,Machine Learning,1,Demand,Previous week,Test,9.0,13.0
+2025-11-05,Machine Learning,1,Revenue,Historical weekly mean,Test,0.78,2.7122727272727274
+2025-11-05,Machine Learning,1,Revenue,Previous week,Test,0.78,2.34
+2025-11-05,Machine Learning,1,Revenue,Random forest depth 9,Test,0.78,2.929003759336332
+2025-11-05,Machine Learning,2,Demand,Historical weekly mean,Test,9.0,16.069767441860463
+2025-11-05,Machine Learning,2,Demand,Lasso α=0.1,Test,9.0,15.98415346121768
+2025-11-05,Machine Learning,2,Demand,Previous week,Test,9.0,17.0
+2025-11-05,Machine Learning,2,Revenue,Historical weekly mean,Test,0.78,2.7209302325581395
+2025-11-05,Machine Learning,2,Revenue,Previous week,Test,0.78,0.78
+2025-11-05,Marketing,1,Demand,Historical weekly mean,Test,21.0,15.340909090909092
+2025-11-05,Marketing,1,Demand,Lasso α=0.1,Test,21.0,15.9926769731489
+2025-11-05,Marketing,1,Demand,Previous week,Test,21.0,16.0
+2025-11-05,Marketing,1,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-11-05,Marketing,1,Revenue,Previous week,Test,0.0,0.0
+2025-11-05,Marketing,1,Revenue,Random forest depth 9,Test,0.0,0.0
+2025-11-05,Marketing,2,Demand,Historical weekly mean,Test,21.0,15.325581395348838
+2025-11-05,Marketing,2,Demand,Lasso α=0.1,Test,21.0,15.98415346121768
+2025-11-05,Marketing,2,Demand,Previous week,Test,21.0,18.0
+2025-11-05,Marketing,2,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-11-05,Marketing,2,Revenue,Previous week,Test,0.0,0.0
+2025-11-05,Programming,1,Demand,Historical weekly mean,Test,12.0,15.522727272727273
+2025-11-05,Programming,1,Demand,Lasso α=0.1,Test,12.0,15.9926769731489
+2025-11-05,Programming,1,Demand,Previous week,Test,12.0,16.0
+2025-11-05,Programming,1,Revenue,Historical weekly mean,Test,1889.12,1513.442727272727
+2025-11-05,Programming,1,Revenue,Previous week,Test,1889.12,944.56
+2025-11-05,Programming,1,Revenue,Random forest depth 9,Test,1889.12,1697.9432093569133
+2025-11-05,Programming,2,Demand,Historical weekly mean,Test,12.0,15.511627906976743
+2025-11-05,Programming,2,Demand,Lasso α=0.1,Test,12.0,15.98415346121768
+2025-11-05,Programming,2,Demand,Previous week,Test,12.0,17.0
+2025-11-05,Programming,2,Revenue,Historical weekly mean,Test,1889.12,1526.6725581395349
+2025-11-05,Programming,2,Revenue,Previous week,Test,1889.12,1889.12
+2025-11-05,Project Management,1,Demand,Historical weekly mean,Test,15.0,15.795454545454545
+2025-11-05,Project Management,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-11-05,Project Management,1,Demand,Previous week,Test,15.0,14.0
+2025-11-05,Project Management,1,Revenue,Historical weekly mean,Test,3722.53,3166.3379545454545
+2025-11-05,Project Management,1,Revenue,Previous week,Test,3722.53,2053.34
+2025-11-05,Project Management,1,Revenue,Random forest depth 9,Test,3722.53,3041.9933298420483
+2025-11-05,Project Management,2,Demand,Historical weekly mean,Test,15.0,15.837209302325581
+2025-11-05,Project Management,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-11-05,Project Management,2,Demand,Previous week,Test,15.0,15.0
+2025-11-05,Project Management,2,Revenue,Historical weekly mean,Test,3722.53,3192.2216279069767
+2025-11-05,Project Management,2,Revenue,Previous week,Test,3722.53,3388.12
+2025-11-05,Web Development,1,Demand,Historical weekly mean,Test,19.0,16.113636363636363
+2025-11-05,Web Development,1,Demand,Lasso α=0.1,Test,19.0,15.9926769731489
+2025-11-05,Web Development,1,Demand,Previous week,Test,19.0,11.0
+2025-11-05,Web Development,1,Revenue,Historical weekly mean,Test,494.51,310.7572727272727
+2025-11-05,Web Development,1,Revenue,Previous week,Test,494.51,95.21000000000001
+2025-11-05,Web Development,1,Revenue,Random forest depth 9,Test,494.51,354.8978817107317
+2025-11-05,Web Development,2,Demand,Historical weekly mean,Test,19.0,16.232558139534884
+2025-11-05,Web Development,2,Demand,Lasso α=0.1,Test,19.0,15.98415346121768
+2025-11-05,Web Development,2,Demand,Previous week,Test,19.0,14.0
+2025-11-05,Web Development,2,Revenue,Historical weekly mean,Test,494.51,315.77
+2025-11-05,Web Development,2,Revenue,Previous week,Test,494.51,209.85000000000002
+2025-11-12,Artificial Intelligence,1,Demand,Historical weekly mean,Test,17.0,15.733333333333334
+2025-11-12,Artificial Intelligence,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-11-12,Artificial Intelligence,1,Demand,Previous week,Test,17.0,22.0
+2025-11-12,Artificial Intelligence,1,Revenue,Historical weekly mean,Test,4734.77,3849.5124444444446
+2025-11-12,Artificial Intelligence,1,Revenue,Previous week,Test,4734.77,5397.21
+2025-11-12,Artificial Intelligence,1,Revenue,Random forest depth 9,Test,4734.77,3916.403739577773
+2025-11-12,Artificial Intelligence,2,Demand,Historical weekly mean,Test,17.0,15.590909090909092
+2025-11-12,Artificial Intelligence,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-11-12,Artificial Intelligence,2,Demand,Previous week,Test,17.0,9.0
+2025-11-12,Artificial Intelligence,2,Revenue,Historical weekly mean,Test,4734.77,3814.3374999999996
+2025-11-12,Artificial Intelligence,2,Revenue,Previous week,Test,4734.77,2329.69
+2025-11-12,Business,1,Demand,Historical weekly mean,Test,21.0,16.11111111111111
+2025-11-12,Business,1,Demand,Lasso α=0.1,Test,21.0,15.9926769731489
+2025-11-12,Business,1,Demand,Previous week,Test,21.0,15.0
+2025-11-12,Business,1,Revenue,Historical weekly mean,Test,3784.8900000000003,3520.1137777777776
+2025-11-12,Business,1,Revenue,Previous week,Test,3784.8900000000003,2847.8
+2025-11-12,Business,1,Revenue,Random forest depth 9,Test,3784.8900000000003,3333.0171499547337
+2025-11-12,Business,2,Demand,Historical weekly mean,Test,21.0,16.136363636363637
+2025-11-12,Business,2,Demand,Lasso α=0.1,Test,21.0,15.98415346121768
+2025-11-12,Business,2,Demand,Previous week,Test,21.0,20.0
+2025-11-12,Business,2,Revenue,Historical weekly mean,Test,3784.8900000000003,3535.3936363636362
+2025-11-12,Business,2,Revenue,Previous week,Test,3784.8900000000003,3743.68
+2025-11-12,Cybersecurity,1,Demand,Historical weekly mean,Test,23.0,15.644444444444446
+2025-11-12,Cybersecurity,1,Demand,Lasso α=0.1,Test,23.0,15.9926769731489
+2025-11-12,Cybersecurity,1,Demand,Previous week,Test,23.0,18.0
+2025-11-12,Cybersecurity,1,Revenue,Historical weekly mean,Test,1182.78,1086.4053333333334
+2025-11-12,Cybersecurity,1,Revenue,Previous week,Test,1182.78,2759.8199999999997
+2025-11-12,Cybersecurity,1,Revenue,Random forest depth 9,Test,1182.78,1394.2683469344731
+2025-11-12,Cybersecurity,2,Demand,Historical weekly mean,Test,23.0,15.59090909090909
+2025-11-12,Cybersecurity,2,Demand,Lasso α=0.1,Test,23.0,15.98415346121768
+2025-11-12,Cybersecurity,2,Demand,Previous week,Test,23.0,13.0
+2025-11-12,Cybersecurity,2,Revenue,Historical weekly mean,Test,1182.78,1048.3731818181818
+2025-11-12,Cybersecurity,2,Revenue,Previous week,Test,1182.78,1182.78
+2025-11-12,Data Science,1,Demand,Historical weekly mean,Test,14.0,17.711111111111112
+2025-11-12,Data Science,1,Demand,Lasso α=0.1,Test,14.0,15.9926769731489
+2025-11-12,Data Science,1,Demand,Previous week,Test,14.0,22.0
+2025-11-12,Data Science,1,Revenue,Historical weekly mean,Test,1369.43,1516.368888888889
+2025-11-12,Data Science,1,Revenue,Previous week,Test,1369.43,2268.1400000000003
+2025-11-12,Data Science,1,Revenue,Random forest depth 9,Test,1369.43,1568.824640097857
+2025-11-12,Data Science,2,Demand,Historical weekly mean,Test,14.0,17.613636363636363
+2025-11-12,Data Science,2,Demand,Lasso α=0.1,Test,14.0,15.98415346121768
+2025-11-12,Data Science,2,Demand,Previous week,Test,14.0,18.0
+2025-11-12,Data Science,2,Revenue,Historical weekly mean,Test,1369.43,1499.283181818182
+2025-11-12,Data Science,2,Revenue,Previous week,Test,1369.43,2022.04
+2025-11-12,Design,1,Demand,Historical weekly mean,Test,21.0,15.895090439276485
+2025-11-12,Design,1,Demand,Lasso α=0.1,Test,21.0,15.9926769731489
+2025-11-12,Design,1,Demand,Previous week,Test,21.0,23.0
+2025-11-12,Design,1,Revenue,Historical weekly mean,Test,1381.85,829.1099999999999
+2025-11-12,Design,1,Revenue,Previous week,Test,1381.85,829.11
+2025-11-12,Design,1,Revenue,Random forest depth 9,Test,1381.85,686.8989244117362
+2025-11-12,Design,2,Demand,Historical weekly mean,Test,21.0,15.73051948051948
+2025-11-12,Design,2,Demand,Lasso α=0.1,Test,21.0,15.98415346121768
+2025-11-12,Design,2,Demand,Previous week,Test,21.0,14.0
+2025-11-12,Design,2,Revenue,Historical weekly mean,Test,1381.85,829.1099999999999
+2025-11-12,Design,2,Revenue,Previous week,Test,1381.85,829.11
+2025-11-12,Digital Marketing,1,Demand,Historical weekly mean,Test,17.0,15.533333333333333
+2025-11-12,Digital Marketing,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-11-12,Digital Marketing,1,Demand,Previous week,Test,17.0,14.0
+2025-11-12,Digital Marketing,1,Revenue,Historical weekly mean,Test,991.8499999999999,1128.2233333333331
+2025-11-12,Digital Marketing,1,Revenue,Previous week,Test,991.8499999999999,1736.26
+2025-11-12,Digital Marketing,1,Revenue,Random forest depth 9,Test,991.8499999999999,1097.0017542346075
+2025-11-12,Digital Marketing,2,Demand,Historical weekly mean,Test,17.0,15.568181818181818
+2025-11-12,Digital Marketing,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-11-12,Digital Marketing,2,Demand,Previous week,Test,17.0,16.0
+2025-11-12,Digital Marketing,2,Revenue,Historical weekly mean,Test,991.8499999999999,1114.404318181818
+2025-11-12,Digital Marketing,2,Revenue,Previous week,Test,991.8499999999999,1239.2899999999997
+2025-11-12,Finance,1,Demand,Historical weekly mean,Test,17.0,16.666666666666668
+2025-11-12,Finance,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-11-12,Finance,1,Demand,Previous week,Test,17.0,15.0
+2025-11-12,Finance,1,Revenue,Historical weekly mean,Test,453.52,547.4862222222223
+2025-11-12,Finance,1,Revenue,Previous week,Test,453.52,399.65999999999997
+2025-11-12,Finance,1,Revenue,Random forest depth 9,Test,453.52,479.2421812910309
+2025-11-12,Finance,2,Demand,Historical weekly mean,Test,17.0,16.704545454545453
+2025-11-12,Finance,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-11-12,Finance,2,Demand,Previous week,Test,17.0,19.0
+2025-11-12,Finance,2,Revenue,Historical weekly mean,Test,453.52,550.8459090909091
+2025-11-12,Finance,2,Revenue,Previous week,Test,453.52,788.0
+2025-11-12,Machine Learning,1,Demand,Historical weekly mean,Test,15.0,15.844444444444445
+2025-11-12,Machine Learning,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-11-12,Machine Learning,1,Demand,Previous week,Test,15.0,9.0
+2025-11-12,Machine Learning,1,Revenue,Historical weekly mean,Test,1.56,2.6693333333333333
+2025-11-12,Machine Learning,1,Revenue,Previous week,Test,1.56,0.78
+2025-11-12,Machine Learning,1,Revenue,Random forest depth 9,Test,1.56,3.105320363606884
+2025-11-12,Machine Learning,2,Demand,Historical weekly mean,Test,15.0,16.0
+2025-11-12,Machine Learning,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-11-12,Machine Learning,2,Demand,Previous week,Test,15.0,13.0
+2025-11-12,Machine Learning,2,Revenue,Historical weekly mean,Test,1.56,2.7122727272727274
+2025-11-12,Machine Learning,2,Revenue,Previous week,Test,1.56,2.34
+2025-11-12,Marketing,1,Demand,Historical weekly mean,Test,21.0,15.466666666666667
+2025-11-12,Marketing,1,Demand,Lasso α=0.1,Test,21.0,15.9926769731489
+2025-11-12,Marketing,1,Demand,Previous week,Test,21.0,21.0
+2025-11-12,Marketing,1,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-11-12,Marketing,1,Revenue,Previous week,Test,0.0,0.0
+2025-11-12,Marketing,1,Revenue,Random forest depth 9,Test,0.0,0.0
+2025-11-12,Marketing,2,Demand,Historical weekly mean,Test,21.0,15.340909090909092
+2025-11-12,Marketing,2,Demand,Lasso α=0.1,Test,21.0,15.98415346121768
+2025-11-12,Marketing,2,Demand,Previous week,Test,21.0,16.0
+2025-11-12,Marketing,2,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-11-12,Marketing,2,Revenue,Previous week,Test,0.0,0.0
+2025-11-12,Programming,1,Demand,Historical weekly mean,Test,20.0,15.444444444444445
+2025-11-12,Programming,1,Demand,Lasso α=0.1,Test,20.0,15.9926769731489
+2025-11-12,Programming,1,Demand,Previous week,Test,20.0,12.0
+2025-11-12,Programming,1,Revenue,Historical weekly mean,Test,2361.3999999999996,1521.791111111111
+2025-11-12,Programming,1,Revenue,Previous week,Test,2361.3999999999996,1889.12
+2025-11-12,Programming,1,Revenue,Random forest depth 9,Test,2361.3999999999996,1713.368108429814
+2025-11-12,Programming,2,Demand,Historical weekly mean,Test,20.0,15.522727272727273
+2025-11-12,Programming,2,Demand,Lasso α=0.1,Test,20.0,15.98415346121768
+2025-11-12,Programming,2,Demand,Previous week,Test,20.0,16.0
+2025-11-12,Programming,2,Revenue,Historical weekly mean,Test,2361.3999999999996,1513.442727272727
+2025-11-12,Programming,2,Revenue,Previous week,Test,2361.3999999999996,944.56
+2025-11-12,Project Management,1,Demand,Historical weekly mean,Test,19.0,15.777777777777779
+2025-11-12,Project Management,1,Demand,Lasso α=0.1,Test,19.0,15.9926769731489
+2025-11-12,Project Management,1,Demand,Previous week,Test,19.0,15.0
+2025-11-12,Project Management,1,Revenue,Historical weekly mean,Test,4065.1400000000003,3178.697777777778
+2025-11-12,Project Management,1,Revenue,Previous week,Test,4065.1400000000003,3722.53
+2025-11-12,Project Management,1,Revenue,Random forest depth 9,Test,4065.1400000000003,3094.2970489863096
+2025-11-12,Project Management,2,Demand,Historical weekly mean,Test,19.0,15.795454545454545
+2025-11-12,Project Management,2,Demand,Lasso α=0.1,Test,19.0,15.98415346121768
+2025-11-12,Project Management,2,Demand,Previous week,Test,19.0,14.0
+2025-11-12,Project Management,2,Revenue,Historical weekly mean,Test,4065.1400000000003,3166.3379545454545
+2025-11-12,Project Management,2,Revenue,Previous week,Test,4065.1400000000003,2053.34
+2025-11-12,Web Development,1,Demand,Historical weekly mean,Test,14.0,16.177777777777777
+2025-11-12,Web Development,1,Demand,Lasso α=0.1,Test,14.0,15.9926769731489
+2025-11-12,Web Development,1,Demand,Previous week,Test,14.0,19.0
+2025-11-12,Web Development,1,Revenue,Historical weekly mean,Test,342.95,314.8406666666666
+2025-11-12,Web Development,1,Revenue,Previous week,Test,342.95,494.51
+2025-11-12,Web Development,1,Revenue,Random forest depth 9,Test,342.95,342.82490875985127
+2025-11-12,Web Development,2,Demand,Historical weekly mean,Test,14.0,16.113636363636363
+2025-11-12,Web Development,2,Demand,Lasso α=0.1,Test,14.0,15.98415346121768
+2025-11-12,Web Development,2,Demand,Previous week,Test,14.0,11.0
+2025-11-12,Web Development,2,Revenue,Historical weekly mean,Test,342.95,310.7572727272727
+2025-11-12,Web Development,2,Revenue,Previous week,Test,342.95,95.21000000000001
+2025-11-19,Artificial Intelligence,1,Demand,Historical weekly mean,Test,17.0,15.76086956521739
+2025-11-19,Artificial Intelligence,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-11-19,Artificial Intelligence,1,Demand,Previous week,Test,17.0,17.0
+2025-11-19,Artificial Intelligence,1,Revenue,Historical weekly mean,Test,4298.59,3868.7571739130435
+2025-11-19,Artificial Intelligence,1,Revenue,Previous week,Test,4298.59,4734.77
+2025-11-19,Artificial Intelligence,1,Revenue,Random forest depth 9,Test,4298.59,3747.1180901502166
+2025-11-19,Artificial Intelligence,2,Demand,Historical weekly mean,Test,17.0,15.733333333333334
+2025-11-19,Artificial Intelligence,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-11-19,Artificial Intelligence,2,Demand,Previous week,Test,17.0,22.0
+2025-11-19,Artificial Intelligence,2,Revenue,Historical weekly mean,Test,4298.59,3849.5124444444446
+2025-11-19,Artificial Intelligence,2,Revenue,Previous week,Test,4298.59,5397.21
+2025-11-19,Business,1,Demand,Historical weekly mean,Test,11.0,16.217391304347828
+2025-11-19,Business,1,Demand,Lasso α=0.1,Test,11.0,15.9926769731489
+2025-11-19,Business,1,Demand,Previous week,Test,11.0,21.0
+2025-11-19,Business,1,Revenue,Historical weekly mean,Test,2077.29,3525.8697826086955
+2025-11-19,Business,1,Revenue,Previous week,Test,2077.29,3784.8900000000003
+2025-11-19,Business,1,Revenue,Random forest depth 9,Test,2077.29,3747.4803966658933
+2025-11-19,Business,2,Demand,Historical weekly mean,Test,11.0,16.11111111111111
+2025-11-19,Business,2,Demand,Lasso α=0.1,Test,11.0,15.98415346121768
+2025-11-19,Business,2,Demand,Previous week,Test,11.0,15.0
+2025-11-19,Business,2,Revenue,Historical weekly mean,Test,2077.29,3520.1137777777776
+2025-11-19,Business,2,Revenue,Previous week,Test,2077.29,2847.8
+2025-11-19,Cybersecurity,1,Demand,Historical weekly mean,Test,11.0,15.804347826086957
+2025-11-19,Cybersecurity,1,Demand,Lasso α=0.1,Test,11.0,15.9926769731489
+2025-11-19,Cybersecurity,1,Demand,Previous week,Test,11.0,23.0
+2025-11-19,Cybersecurity,1,Revenue,Historical weekly mean,Test,1577.04,1088.5004347826086
+2025-11-19,Cybersecurity,1,Revenue,Previous week,Test,1577.04,1182.78
+2025-11-19,Cybersecurity,1,Revenue,Random forest depth 9,Test,1577.04,863.8846551541706
+2025-11-19,Cybersecurity,2,Demand,Historical weekly mean,Test,11.0,15.644444444444446
+2025-11-19,Cybersecurity,2,Demand,Lasso α=0.1,Test,11.0,15.98415346121768
+2025-11-19,Cybersecurity,2,Demand,Previous week,Test,11.0,18.0
+2025-11-19,Cybersecurity,2,Revenue,Historical weekly mean,Test,1577.04,1086.4053333333334
+2025-11-19,Cybersecurity,2,Revenue,Previous week,Test,1577.04,2759.8199999999997
+2025-11-19,Data Science,1,Demand,Historical weekly mean,Test,14.0,17.630434782608695
+2025-11-19,Data Science,1,Demand,Lasso α=0.1,Test,14.0,15.9926769731489
+2025-11-19,Data Science,1,Demand,Previous week,Test,14.0,14.0
+2025-11-19,Data Science,1,Revenue,Historical weekly mean,Test,770.29,1513.1745652173913
+2025-11-19,Data Science,1,Revenue,Previous week,Test,770.29,1369.43
+2025-11-19,Data Science,1,Revenue,Random forest depth 9,Test,770.29,1126.7099327916617
+2025-11-19,Data Science,2,Demand,Historical weekly mean,Test,14.0,17.711111111111112
+2025-11-19,Data Science,2,Demand,Lasso α=0.1,Test,14.0,15.98415346121768
+2025-11-19,Data Science,2,Demand,Previous week,Test,14.0,22.0
+2025-11-19,Data Science,2,Revenue,Historical weekly mean,Test,770.29,1516.368888888889
+2025-11-19,Data Science,2,Revenue,Previous week,Test,770.29,2268.1400000000003
+2025-11-19,Design,1,Demand,Historical weekly mean,Test,10.0,16.00691699604743
+2025-11-19,Design,1,Demand,Lasso α=0.1,Test,10.0,15.9926769731489
+2025-11-19,Design,1,Demand,Previous week,Test,10.0,21.0
+2025-11-19,Design,1,Revenue,Historical weekly mean,Test,552.74,841.1260869565218
+2025-11-19,Design,1,Revenue,Previous week,Test,552.74,1381.85
+2025-11-19,Design,1,Revenue,Random forest depth 9,Test,552.74,707.0050046657313
+2025-11-19,Design,2,Demand,Historical weekly mean,Test,10.0,15.895090439276485
+2025-11-19,Design,2,Demand,Lasso α=0.1,Test,10.0,15.98415346121768
+2025-11-19,Design,2,Demand,Previous week,Test,10.0,23.0
+2025-11-19,Design,2,Revenue,Historical weekly mean,Test,552.74,829.1099999999999
+2025-11-19,Design,2,Revenue,Previous week,Test,552.74,829.11
+2025-11-19,Digital Marketing,1,Demand,Historical weekly mean,Test,20.0,15.565217391304348
+2025-11-19,Digital Marketing,1,Demand,Lasso α=0.1,Test,20.0,15.9926769731489
+2025-11-19,Digital Marketing,1,Demand,Previous week,Test,20.0,17.0
+2025-11-19,Digital Marketing,1,Revenue,Historical weekly mean,Test,1381.58,1125.2586956521739
+2025-11-19,Digital Marketing,1,Revenue,Previous week,Test,1381.58,991.8499999999999
+2025-11-19,Digital Marketing,1,Revenue,Random forest depth 9,Test,1381.58,1114.2057515798338
+2025-11-19,Digital Marketing,2,Demand,Historical weekly mean,Test,20.0,15.533333333333333
+2025-11-19,Digital Marketing,2,Demand,Lasso α=0.1,Test,20.0,15.98415346121768
+2025-11-19,Digital Marketing,2,Demand,Previous week,Test,20.0,14.0
+2025-11-19,Digital Marketing,2,Revenue,Historical weekly mean,Test,1381.58,1128.2233333333331
+2025-11-19,Digital Marketing,2,Revenue,Previous week,Test,1381.58,1736.26
+2025-11-19,Finance,1,Demand,Historical weekly mean,Test,19.0,16.67391304347826
+2025-11-19,Finance,1,Demand,Lasso α=0.1,Test,19.0,15.9926769731489
+2025-11-19,Finance,1,Demand,Previous week,Test,19.0,17.0
+2025-11-19,Finance,1,Revenue,Historical weekly mean,Test,518.7,545.4434782608696
+2025-11-19,Finance,1,Revenue,Previous week,Test,518.7,453.52
+2025-11-19,Finance,1,Revenue,Random forest depth 9,Test,518.7,476.79562798994345
+2025-11-19,Finance,2,Demand,Historical weekly mean,Test,19.0,16.666666666666668
+2025-11-19,Finance,2,Demand,Lasso α=0.1,Test,19.0,15.98415346121768
+2025-11-19,Finance,2,Demand,Previous week,Test,19.0,15.0
+2025-11-19,Finance,2,Revenue,Historical weekly mean,Test,518.7,547.4862222222223
+2025-11-19,Finance,2,Revenue,Previous week,Test,518.7,399.65999999999997
+2025-11-19,Machine Learning,1,Demand,Historical weekly mean,Test,18.0,15.826086956521738
+2025-11-19,Machine Learning,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-11-19,Machine Learning,1,Demand,Previous week,Test,18.0,15.0
+2025-11-19,Machine Learning,1,Revenue,Historical weekly mean,Test,2.34,2.645217391304348
+2025-11-19,Machine Learning,1,Revenue,Previous week,Test,2.34,1.56
+2025-11-19,Machine Learning,1,Revenue,Random forest depth 9,Test,2.34,2.9081653356910113
+2025-11-19,Machine Learning,2,Demand,Historical weekly mean,Test,18.0,15.844444444444445
+2025-11-19,Machine Learning,2,Demand,Lasso α=0.1,Test,18.0,15.98415346121768
+2025-11-19,Machine Learning,2,Demand,Previous week,Test,18.0,9.0
+2025-11-19,Machine Learning,2,Revenue,Historical weekly mean,Test,2.34,2.6693333333333333
+2025-11-19,Machine Learning,2,Revenue,Previous week,Test,2.34,0.78
+2025-11-19,Marketing,1,Demand,Historical weekly mean,Test,17.0,15.58695652173913
+2025-11-19,Marketing,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-11-19,Marketing,1,Demand,Previous week,Test,17.0,21.0
+2025-11-19,Marketing,1,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-11-19,Marketing,1,Revenue,Previous week,Test,0.0,0.0
+2025-11-19,Marketing,1,Revenue,Random forest depth 9,Test,0.0,0.0
+2025-11-19,Marketing,2,Demand,Historical weekly mean,Test,17.0,15.466666666666667
+2025-11-19,Marketing,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-11-19,Marketing,2,Demand,Previous week,Test,17.0,21.0
+2025-11-19,Marketing,2,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-11-19,Marketing,2,Revenue,Previous week,Test,0.0,0.0
+2025-11-19,Programming,1,Demand,Historical weekly mean,Test,19.0,15.543478260869565
+2025-11-19,Programming,1,Demand,Lasso α=0.1,Test,19.0,15.9926769731489
+2025-11-19,Programming,1,Demand,Previous week,Test,19.0,20.0
+2025-11-19,Programming,1,Revenue,Historical weekly mean,Test,472.28,1540.0434782608695
+2025-11-19,Programming,1,Revenue,Previous week,Test,472.28,2361.3999999999996
+2025-11-19,Programming,1,Revenue,Random forest depth 9,Test,472.28,1682.642291824247
+2025-11-19,Programming,2,Demand,Historical weekly mean,Test,19.0,15.444444444444445
+2025-11-19,Programming,2,Demand,Lasso α=0.1,Test,19.0,15.98415346121768
+2025-11-19,Programming,2,Demand,Previous week,Test,19.0,12.0
+2025-11-19,Programming,2,Revenue,Historical weekly mean,Test,472.28,1521.791111111111
+2025-11-19,Programming,2,Revenue,Previous week,Test,472.28,1889.12
+2025-11-19,Project Management,1,Demand,Historical weekly mean,Test,18.0,15.847826086956522
+2025-11-19,Project Management,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-11-19,Project Management,1,Demand,Previous week,Test,18.0,19.0
+2025-11-19,Project Management,1,Revenue,Historical weekly mean,Test,4061.04,3197.9682608695653
+2025-11-19,Project Management,1,Revenue,Previous week,Test,4061.04,4065.1400000000003
+2025-11-19,Project Management,1,Revenue,Random forest depth 9,Test,4061.04,3298.628785862804
+2025-11-19,Project Management,2,Demand,Historical weekly mean,Test,18.0,15.777777777777779
+2025-11-19,Project Management,2,Demand,Lasso α=0.1,Test,18.0,15.98415346121768
+2025-11-19,Project Management,2,Demand,Previous week,Test,18.0,15.0
+2025-11-19,Project Management,2,Revenue,Historical weekly mean,Test,4061.04,3178.697777777778
+2025-11-19,Project Management,2,Revenue,Previous week,Test,4061.04,3722.53
+2025-11-19,Web Development,1,Demand,Historical weekly mean,Test,16.0,16.130434782608695
+2025-11-19,Web Development,1,Demand,Lasso α=0.1,Test,16.0,15.9926769731489
+2025-11-19,Web Development,1,Demand,Previous week,Test,16.0,14.0
+2025-11-19,Web Development,1,Revenue,Historical weekly mean,Test,190.42000000000002,315.4517391304348
+2025-11-19,Web Development,1,Revenue,Previous week,Test,190.42000000000002,342.95
+2025-11-19,Web Development,1,Revenue,Random forest depth 9,Test,190.42000000000002,333.3109194885681
+2025-11-19,Web Development,2,Demand,Historical weekly mean,Test,16.0,16.177777777777777
+2025-11-19,Web Development,2,Demand,Lasso α=0.1,Test,16.0,15.98415346121768
+2025-11-19,Web Development,2,Demand,Previous week,Test,16.0,19.0
+2025-11-19,Web Development,2,Revenue,Historical weekly mean,Test,190.42000000000002,314.8406666666666
+2025-11-19,Web Development,2,Revenue,Previous week,Test,190.42000000000002,494.51
+2025-11-26,Artificial Intelligence,1,Demand,Historical weekly mean,Test,25.0,15.787234042553191
+2025-11-26,Artificial Intelligence,1,Demand,Lasso α=0.1,Test,25.0,15.9926769731489
+2025-11-26,Artificial Intelligence,1,Demand,Previous week,Test,25.0,17.0
+2025-11-26,Artificial Intelligence,1,Revenue,Historical weekly mean,Test,6458.0,3877.902553191489
+2025-11-26,Artificial Intelligence,1,Revenue,Previous week,Test,6458.0,4298.59
+2025-11-26,Artificial Intelligence,1,Revenue,Random forest depth 9,Test,6458.0,3673.0167314646715
+2025-11-26,Artificial Intelligence,2,Demand,Historical weekly mean,Test,25.0,15.76086956521739
+2025-11-26,Artificial Intelligence,2,Demand,Lasso α=0.1,Test,25.0,15.98415346121768
+2025-11-26,Artificial Intelligence,2,Demand,Previous week,Test,25.0,17.0
+2025-11-26,Artificial Intelligence,2,Revenue,Historical weekly mean,Test,6458.0,3868.7571739130435
+2025-11-26,Artificial Intelligence,2,Revenue,Previous week,Test,6458.0,4734.77
+2025-11-26,Business,1,Demand,Historical weekly mean,Test,15.0,16.106382978723403
+2025-11-26,Business,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-11-26,Business,1,Demand,Previous week,Test,15.0,11.0
+2025-11-26,Business,1,Revenue,Historical weekly mean,Test,3258.2200000000003,3495.0489361702125
+2025-11-26,Business,1,Revenue,Previous week,Test,3258.2200000000003,2077.29
+2025-11-26,Business,1,Revenue,Random forest depth 9,Test,3258.2200000000003,3732.2473915989767
+2025-11-26,Business,2,Demand,Historical weekly mean,Test,15.0,16.217391304347828
+2025-11-26,Business,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-11-26,Business,2,Demand,Previous week,Test,15.0,21.0
+2025-11-26,Business,2,Revenue,Historical weekly mean,Test,3258.2200000000003,3525.8697826086955
+2025-11-26,Business,2,Revenue,Previous week,Test,3258.2200000000003,3784.8900000000003
+2025-11-26,Cybersecurity,1,Demand,Historical weekly mean,Test,18.0,15.702127659574469
+2025-11-26,Cybersecurity,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-11-26,Cybersecurity,1,Demand,Previous week,Test,18.0,11.0
+2025-11-26,Cybersecurity,1,Revenue,Historical weekly mean,Test,2365.56,1098.8948936170211
+2025-11-26,Cybersecurity,1,Revenue,Previous week,Test,2365.56,1577.04
+2025-11-26,Cybersecurity,1,Revenue,Random forest depth 9,Test,2365.56,979.8099853044756
+2025-11-26,Cybersecurity,2,Demand,Historical weekly mean,Test,18.0,15.804347826086957
+2025-11-26,Cybersecurity,2,Demand,Lasso α=0.1,Test,18.0,15.98415346121768
+2025-11-26,Cybersecurity,2,Demand,Previous week,Test,18.0,23.0
+2025-11-26,Cybersecurity,2,Revenue,Historical weekly mean,Test,2365.56,1088.5004347826086
+2025-11-26,Cybersecurity,2,Revenue,Previous week,Test,2365.56,1182.78
+2025-11-26,Data Science,1,Demand,Historical weekly mean,Test,19.0,17.5531914893617
+2025-11-26,Data Science,1,Demand,Lasso α=0.1,Test,19.0,15.9926769731489
+2025-11-26,Data Science,1,Demand,Previous week,Test,19.0,14.0
+2025-11-26,Data Science,1,Revenue,Historical weekly mean,Test,1733.21,1497.368510638298
+2025-11-26,Data Science,1,Revenue,Previous week,Test,1733.21,770.29
+2025-11-26,Data Science,1,Revenue,Random forest depth 9,Test,1733.21,1171.5568588347312
+2025-11-26,Data Science,2,Demand,Historical weekly mean,Test,19.0,17.630434782608695
+2025-11-26,Data Science,2,Demand,Lasso α=0.1,Test,19.0,15.98415346121768
+2025-11-26,Data Science,2,Demand,Previous week,Test,19.0,14.0
+2025-11-26,Data Science,2,Revenue,Historical weekly mean,Test,1733.21,1513.1745652173913
+2025-11-26,Data Science,2,Revenue,Previous week,Test,1733.21,1369.43
+2025-11-26,Design,1,Demand,Historical weekly mean,Test,15.0,15.878959810874704
+2025-11-26,Design,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-11-26,Design,1,Demand,Previous week,Test,15.0,10.0
+2025-11-26,Design,1,Revenue,Historical weekly mean,Test,552.74,834.9902127659575
+2025-11-26,Design,1,Revenue,Previous week,Test,552.74,552.74
+2025-11-26,Design,1,Revenue,Random forest depth 9,Test,552.74,775.9767959908626
+2025-11-26,Design,2,Demand,Historical weekly mean,Test,15.0,16.00691699604743
+2025-11-26,Design,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-11-26,Design,2,Demand,Previous week,Test,15.0,21.0
+2025-11-26,Design,2,Revenue,Historical weekly mean,Test,552.74,841.1260869565218
+2025-11-26,Design,2,Revenue,Previous week,Test,552.74,1381.85
+2025-11-26,Digital Marketing,1,Demand,Historical weekly mean,Test,18.0,15.659574468085106
+2025-11-26,Digital Marketing,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-11-26,Digital Marketing,1,Demand,Previous week,Test,18.0,20.0
+2025-11-26,Digital Marketing,1,Revenue,Historical weekly mean,Test,744.41,1130.712340425532
+2025-11-26,Digital Marketing,1,Revenue,Previous week,Test,744.41,1381.58
+2025-11-26,Digital Marketing,1,Revenue,Random forest depth 9,Test,744.41,1077.0750906819067
+2025-11-26,Digital Marketing,2,Demand,Historical weekly mean,Test,18.0,15.565217391304348
+2025-11-26,Digital Marketing,2,Demand,Lasso α=0.1,Test,18.0,15.98415346121768
+2025-11-26,Digital Marketing,2,Demand,Previous week,Test,18.0,17.0
+2025-11-26,Digital Marketing,2,Revenue,Historical weekly mean,Test,744.41,1125.2586956521739
+2025-11-26,Digital Marketing,2,Revenue,Previous week,Test,744.41,991.8499999999999
+2025-11-26,Finance,1,Demand,Historical weekly mean,Test,13.0,16.72340425531915
+2025-11-26,Finance,1,Demand,Lasso α=0.1,Test,13.0,15.9926769731489
+2025-11-26,Finance,1,Demand,Previous week,Test,13.0,19.0
+2025-11-26,Finance,1,Revenue,Historical weekly mean,Test,464.84000000000003,544.8744680851064
+2025-11-26,Finance,1,Revenue,Previous week,Test,464.84000000000003,518.7
+2025-11-26,Finance,1,Revenue,Random forest depth 9,Test,464.84000000000003,475.31220736682275
+2025-11-26,Finance,2,Demand,Historical weekly mean,Test,13.0,16.67391304347826
+2025-11-26,Finance,2,Demand,Lasso α=0.1,Test,13.0,15.98415346121768
+2025-11-26,Finance,2,Demand,Previous week,Test,13.0,17.0
+2025-11-26,Finance,2,Revenue,Historical weekly mean,Test,464.84000000000003,545.4434782608696
+2025-11-26,Finance,2,Revenue,Previous week,Test,464.84000000000003,453.52
+2025-11-26,Machine Learning,1,Demand,Historical weekly mean,Test,15.0,15.872340425531915
+2025-11-26,Machine Learning,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-11-26,Machine Learning,1,Demand,Previous week,Test,15.0,18.0
+2025-11-26,Machine Learning,1,Revenue,Historical weekly mean,Test,0.78,2.638723404255319
+2025-11-26,Machine Learning,1,Revenue,Previous week,Test,0.78,2.34
+2025-11-26,Machine Learning,1,Revenue,Random forest depth 9,Test,0.78,2.8873269120456913
+2025-11-26,Machine Learning,2,Demand,Historical weekly mean,Test,15.0,15.826086956521738
+2025-11-26,Machine Learning,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-11-26,Machine Learning,2,Demand,Previous week,Test,15.0,15.0
+2025-11-26,Machine Learning,2,Revenue,Historical weekly mean,Test,0.78,2.645217391304348
+2025-11-26,Machine Learning,2,Revenue,Previous week,Test,0.78,1.56
+2025-11-26,Marketing,1,Demand,Historical weekly mean,Test,15.0,15.617021276595745
+2025-11-26,Marketing,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-11-26,Marketing,1,Demand,Previous week,Test,15.0,17.0
+2025-11-26,Marketing,1,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-11-26,Marketing,1,Revenue,Previous week,Test,0.0,0.0
+2025-11-26,Marketing,1,Revenue,Random forest depth 9,Test,0.0,0.0
+2025-11-26,Marketing,2,Demand,Historical weekly mean,Test,15.0,15.58695652173913
+2025-11-26,Marketing,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-11-26,Marketing,2,Demand,Previous week,Test,15.0,21.0
+2025-11-26,Marketing,2,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-11-26,Marketing,2,Revenue,Previous week,Test,0.0,0.0
+2025-11-26,Programming,1,Demand,Historical weekly mean,Test,17.0,15.617021276595745
+2025-11-26,Programming,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-11-26,Programming,1,Demand,Previous week,Test,17.0,19.0
+2025-11-26,Programming,1,Revenue,Historical weekly mean,Test,944.56,1517.325106382979
+2025-11-26,Programming,1,Revenue,Previous week,Test,944.56,472.28
+2025-11-26,Programming,1,Revenue,Random forest depth 9,Test,944.56,1371.8983843477247
+2025-11-26,Programming,2,Demand,Historical weekly mean,Test,17.0,15.543478260869565
+2025-11-26,Programming,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-11-26,Programming,2,Demand,Previous week,Test,17.0,20.0
+2025-11-26,Programming,2,Revenue,Historical weekly mean,Test,944.56,1540.0434782608695
+2025-11-26,Programming,2,Revenue,Previous week,Test,944.56,2361.3999999999996
+2025-11-26,Project Management,1,Demand,Historical weekly mean,Test,20.0,15.893617021276595
+2025-11-26,Project Management,1,Demand,Lasso α=0.1,Test,20.0,15.9926769731489
+2025-11-26,Project Management,1,Demand,Previous week,Test,20.0,18.0
+2025-11-26,Project Management,1,Revenue,Historical weekly mean,Test,4353.37,3216.331489361702
+2025-11-26,Project Management,1,Revenue,Previous week,Test,4353.37,4061.04
+2025-11-26,Project Management,1,Revenue,Random forest depth 9,Test,4353.37,3213.0632259967006
+2025-11-26,Project Management,2,Demand,Historical weekly mean,Test,20.0,15.847826086956522
+2025-11-26,Project Management,2,Demand,Lasso α=0.1,Test,20.0,15.98415346121768
+2025-11-26,Project Management,2,Demand,Previous week,Test,20.0,19.0
+2025-11-26,Project Management,2,Revenue,Historical weekly mean,Test,4353.37,3197.9682608695653
+2025-11-26,Project Management,2,Revenue,Previous week,Test,4353.37,4065.1400000000003
+2025-11-26,Web Development,1,Demand,Historical weekly mean,Test,13.0,16.127659574468083
+2025-11-26,Web Development,1,Demand,Lasso α=0.1,Test,13.0,15.9926769731489
+2025-11-26,Web Development,1,Demand,Previous week,Test,13.0,16.0
+2025-11-26,Web Development,1,Revenue,Historical weekly mean,Test,380.84000000000003,312.79148936170213
+2025-11-26,Web Development,1,Revenue,Previous week,Test,380.84000000000003,190.42000000000002
+2025-11-26,Web Development,1,Revenue,Random forest depth 9,Test,380.84000000000003,346.8700111953451
+2025-11-26,Web Development,2,Demand,Historical weekly mean,Test,13.0,16.130434782608695
+2025-11-26,Web Development,2,Demand,Lasso α=0.1,Test,13.0,15.98415346121768
+2025-11-26,Web Development,2,Demand,Previous week,Test,13.0,14.0
+2025-11-26,Web Development,2,Revenue,Historical weekly mean,Test,380.84000000000003,315.4517391304348
+2025-11-26,Web Development,2,Revenue,Previous week,Test,380.84000000000003,342.95
+2025-12-03,Artificial Intelligence,1,Demand,Historical weekly mean,Test,18.0,15.979166666666666
+2025-12-03,Artificial Intelligence,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-12-03,Artificial Intelligence,1,Demand,Previous week,Test,18.0,25.0
+2025-12-03,Artificial Intelligence,1,Revenue,Historical weekly mean,Test,3656.91,3931.6545833333334
+2025-12-03,Artificial Intelligence,1,Revenue,Previous week,Test,3656.91,6458.0
+2025-12-03,Artificial Intelligence,1,Revenue,Random forest depth 9,Test,3656.91,3756.1832538526724
+2025-12-03,Artificial Intelligence,2,Demand,Historical weekly mean,Test,18.0,15.787234042553191
+2025-12-03,Artificial Intelligence,2,Demand,Lasso α=0.1,Test,18.0,15.98415346121768
+2025-12-03,Artificial Intelligence,2,Demand,Previous week,Test,18.0,17.0
+2025-12-03,Artificial Intelligence,2,Revenue,Historical weekly mean,Test,3656.91,3877.902553191489
+2025-12-03,Artificial Intelligence,2,Revenue,Previous week,Test,3656.91,4298.59
+2025-12-03,Business,1,Demand,Historical weekly mean,Test,20.0,16.083333333333332
+2025-12-03,Business,1,Demand,Lasso α=0.1,Test,20.0,15.9926769731489
+2025-12-03,Business,1,Demand,Previous week,Test,20.0,15.0
+2025-12-03,Business,1,Revenue,Historical weekly mean,Test,4478.14,3490.115
+2025-12-03,Business,1,Revenue,Previous week,Test,4478.14,3258.2200000000003
+2025-12-03,Business,1,Revenue,Random forest depth 9,Test,4478.14,3587.2292575987394
+2025-12-03,Business,2,Demand,Historical weekly mean,Test,20.0,16.106382978723403
+2025-12-03,Business,2,Demand,Lasso α=0.1,Test,20.0,15.98415346121768
+2025-12-03,Business,2,Demand,Previous week,Test,20.0,11.0
+2025-12-03,Business,2,Revenue,Historical weekly mean,Test,4478.14,3495.0489361702125
+2025-12-03,Business,2,Revenue,Previous week,Test,4478.14,2077.29
+2025-12-03,Cybersecurity,1,Demand,Historical weekly mean,Test,18.0,15.75
+2025-12-03,Cybersecurity,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-12-03,Cybersecurity,1,Demand,Previous week,Test,18.0,18.0
+2025-12-03,Cybersecurity,1,Revenue,Historical weekly mean,Test,1971.3,1125.2837499999998
+2025-12-03,Cybersecurity,1,Revenue,Previous week,Test,1971.3,2365.56
+2025-12-03,Cybersecurity,1,Revenue,Random forest depth 9,Test,1971.3,1162.1418142559578
+2025-12-03,Cybersecurity,2,Demand,Historical weekly mean,Test,18.0,15.702127659574469
+2025-12-03,Cybersecurity,2,Demand,Lasso α=0.1,Test,18.0,15.98415346121768
+2025-12-03,Cybersecurity,2,Demand,Previous week,Test,18.0,11.0
+2025-12-03,Cybersecurity,2,Revenue,Historical weekly mean,Test,1971.3,1098.8948936170211
+2025-12-03,Cybersecurity,2,Revenue,Previous week,Test,1971.3,1577.04
+2025-12-03,Data Science,1,Demand,Historical weekly mean,Test,19.0,17.583333333333332
+2025-12-03,Data Science,1,Demand,Lasso α=0.1,Test,19.0,15.9926769731489
+2025-12-03,Data Science,1,Demand,Previous week,Test,19.0,19.0
+2025-12-03,Data Science,1,Revenue,Historical weekly mean,Test,1786.68,1502.2818750000001
+2025-12-03,Data Science,1,Revenue,Previous week,Test,1786.68,1733.21
+2025-12-03,Data Science,1,Revenue,Random forest depth 9,Test,1786.68,1365.2044361088497
+2025-12-03,Data Science,2,Demand,Historical weekly mean,Test,19.0,17.5531914893617
+2025-12-03,Data Science,2,Demand,Lasso α=0.1,Test,19.0,15.98415346121768
+2025-12-03,Data Science,2,Demand,Previous week,Test,19.0,14.0
+2025-12-03,Data Science,2,Revenue,Historical weekly mean,Test,1786.68,1497.368510638298
+2025-12-03,Data Science,2,Revenue,Previous week,Test,1786.68,770.29
+2025-12-03,Design,1,Demand,Historical weekly mean,Test,17.0,15.860507246376812
+2025-12-03,Design,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-12-03,Design,1,Demand,Previous week,Test,17.0,15.0
+2025-12-03,Design,1,Revenue,Historical weekly mean,Test,0.0,829.11
+2025-12-03,Design,1,Revenue,Previous week,Test,0.0,552.74
+2025-12-03,Design,1,Revenue,Random forest depth 9,Test,0.0,805.491929878911
+2025-12-03,Design,2,Demand,Historical weekly mean,Test,17.0,15.878959810874704
+2025-12-03,Design,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-12-03,Design,2,Demand,Previous week,Test,17.0,10.0
+2025-12-03,Design,2,Revenue,Historical weekly mean,Test,0.0,834.9902127659575
+2025-12-03,Design,2,Revenue,Previous week,Test,0.0,552.74
+2025-12-03,Digital Marketing,1,Demand,Historical weekly mean,Test,16.0,15.708333333333334
+2025-12-03,Digital Marketing,1,Demand,Lasso α=0.1,Test,16.0,15.9926769731489
+2025-12-03,Digital Marketing,1,Demand,Previous week,Test,16.0,18.0
+2025-12-03,Digital Marketing,1,Revenue,Historical weekly mean,Test,602.12,1122.664375
+2025-12-03,Digital Marketing,1,Revenue,Previous week,Test,602.12,744.41
+2025-12-03,Digital Marketing,1,Revenue,Random forest depth 9,Test,602.12,1250.2141789224615
+2025-12-03,Digital Marketing,2,Demand,Historical weekly mean,Test,16.0,15.659574468085106
+2025-12-03,Digital Marketing,2,Demand,Lasso α=0.1,Test,16.0,15.98415346121768
+2025-12-03,Digital Marketing,2,Demand,Previous week,Test,16.0,20.0
+2025-12-03,Digital Marketing,2,Revenue,Historical weekly mean,Test,602.12,1130.712340425532
+2025-12-03,Digital Marketing,2,Revenue,Previous week,Test,602.12,1381.58
+2025-12-03,Finance,1,Demand,Historical weekly mean,Test,16.0,16.645833333333336
+2025-12-03,Finance,1,Demand,Lasso α=0.1,Test,16.0,15.9926769731489
+2025-12-03,Finance,1,Demand,Previous week,Test,16.0,13.0
+2025-12-03,Finance,1,Revenue,Historical weekly mean,Test,410.98,543.2070833333335
+2025-12-03,Finance,1,Revenue,Previous week,Test,410.98,464.84000000000003
+2025-12-03,Finance,1,Revenue,Random forest depth 9,Test,410.98,520.1473175125914
+2025-12-03,Finance,2,Demand,Historical weekly mean,Test,16.0,16.72340425531915
+2025-12-03,Finance,2,Demand,Lasso α=0.1,Test,16.0,15.98415346121768
+2025-12-03,Finance,2,Demand,Previous week,Test,16.0,19.0
+2025-12-03,Finance,2,Revenue,Historical weekly mean,Test,410.98,544.8744680851064
+2025-12-03,Finance,2,Revenue,Previous week,Test,410.98,518.7
+2025-12-03,Machine Learning,1,Demand,Historical weekly mean,Test,12.0,15.854166666666668
+2025-12-03,Machine Learning,1,Demand,Lasso α=0.1,Test,12.0,15.9926769731489
+2025-12-03,Machine Learning,1,Demand,Previous week,Test,12.0,15.0
+2025-12-03,Machine Learning,1,Revenue,Historical weekly mean,Test,3.9,2.6
+2025-12-03,Machine Learning,1,Revenue,Previous week,Test,3.9,0.78
+2025-12-03,Machine Learning,1,Revenue,Random forest depth 9,Test,3.9,3.0724045206067254
+2025-12-03,Machine Learning,2,Demand,Historical weekly mean,Test,12.0,15.872340425531915
+2025-12-03,Machine Learning,2,Demand,Lasso α=0.1,Test,12.0,15.98415346121768
+2025-12-03,Machine Learning,2,Demand,Previous week,Test,12.0,18.0
+2025-12-03,Machine Learning,2,Revenue,Historical weekly mean,Test,3.9,2.638723404255319
+2025-12-03,Machine Learning,2,Revenue,Previous week,Test,3.9,2.34
+2025-12-03,Marketing,1,Demand,Historical weekly mean,Test,15.0,15.604166666666666
+2025-12-03,Marketing,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-12-03,Marketing,1,Demand,Previous week,Test,15.0,15.0
+2025-12-03,Marketing,1,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-12-03,Marketing,1,Revenue,Previous week,Test,0.0,0.0
+2025-12-03,Marketing,1,Revenue,Random forest depth 9,Test,0.0,0.0
+2025-12-03,Marketing,2,Demand,Historical weekly mean,Test,15.0,15.617021276595745
+2025-12-03,Marketing,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-12-03,Marketing,2,Demand,Previous week,Test,15.0,17.0
+2025-12-03,Marketing,2,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-12-03,Marketing,2,Revenue,Previous week,Test,0.0,0.0
+2025-12-03,Programming,1,Demand,Historical weekly mean,Test,15.0,15.645833333333334
+2025-12-03,Programming,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-12-03,Programming,1,Demand,Previous week,Test,15.0,17.0
+2025-12-03,Programming,1,Revenue,Historical weekly mean,Test,1889.12,1505.3925
+2025-12-03,Programming,1,Revenue,Previous week,Test,1889.12,944.56
+2025-12-03,Programming,1,Revenue,Random forest depth 9,Test,1889.12,1399.0059554436832
+2025-12-03,Programming,2,Demand,Historical weekly mean,Test,15.0,15.617021276595745
+2025-12-03,Programming,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-12-03,Programming,2,Demand,Previous week,Test,15.0,19.0
+2025-12-03,Programming,2,Revenue,Historical weekly mean,Test,1889.12,1517.325106382979
+2025-12-03,Programming,2,Revenue,Previous week,Test,1889.12,472.28
+2025-12-03,Project Management,1,Demand,Historical weekly mean,Test,16.0,15.979166666666666
+2025-12-03,Project Management,1,Demand,Lasso α=0.1,Test,16.0,15.9926769731489
+2025-12-03,Project Management,1,Demand,Previous week,Test,16.0,20.0
+2025-12-03,Project Management,1,Revenue,Historical weekly mean,Test,3737.1500000000005,3240.0197916666666
+2025-12-03,Project Management,1,Revenue,Previous week,Test,3737.1500000000005,4353.37
+2025-12-03,Project Management,1,Revenue,Random forest depth 9,Test,3737.1500000000005,2932.814933128162
+2025-12-03,Project Management,2,Demand,Historical weekly mean,Test,16.0,15.893617021276595
+2025-12-03,Project Management,2,Demand,Lasso α=0.1,Test,16.0,15.98415346121768
+2025-12-03,Project Management,2,Demand,Previous week,Test,16.0,18.0
+2025-12-03,Project Management,2,Revenue,Historical weekly mean,Test,3737.1500000000005,3216.331489361702
+2025-12-03,Project Management,2,Revenue,Previous week,Test,3737.1500000000005,4061.04
+2025-12-03,Web Development,1,Demand,Historical weekly mean,Test,20.0,16.0625
+2025-12-03,Web Development,1,Demand,Lasso α=0.1,Test,20.0,15.9926769731489
+2025-12-03,Web Development,1,Demand,Previous week,Test,20.0,13.0
+2025-12-03,Web Development,1,Revenue,Historical weekly mean,Test,438.16,314.2091666666667
+2025-12-03,Web Development,1,Revenue,Previous week,Test,438.16,380.84000000000003
+2025-12-03,Web Development,1,Revenue,Random forest depth 9,Test,438.16,319.13507613356364
+2025-12-03,Web Development,2,Demand,Historical weekly mean,Test,20.0,16.127659574468083
+2025-12-03,Web Development,2,Demand,Lasso α=0.1,Test,20.0,15.98415346121768
+2025-12-03,Web Development,2,Demand,Previous week,Test,20.0,16.0
+2025-12-03,Web Development,2,Revenue,Historical weekly mean,Test,438.16,312.79148936170213
+2025-12-03,Web Development,2,Revenue,Previous week,Test,438.16,190.42000000000002
+2025-12-10,Artificial Intelligence,1,Demand,Historical weekly mean,Test,15.0,16.02040816326531
+2025-12-10,Artificial Intelligence,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-12-10,Artificial Intelligence,1,Demand,Previous week,Test,15.0,18.0
+2025-12-10,Artificial Intelligence,1,Revenue,Historical weekly mean,Test,4725.43,3926.047551020408
+2025-12-10,Artificial Intelligence,1,Revenue,Previous week,Test,4725.43,3656.91
+2025-12-10,Artificial Intelligence,1,Revenue,Random forest depth 9,Test,4725.43,3879.650686268331
+2025-12-10,Artificial Intelligence,2,Demand,Historical weekly mean,Test,15.0,15.979166666666666
+2025-12-10,Artificial Intelligence,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-12-10,Artificial Intelligence,2,Demand,Previous week,Test,15.0,25.0
+2025-12-10,Artificial Intelligence,2,Revenue,Historical weekly mean,Test,4725.43,3931.6545833333334
+2025-12-10,Artificial Intelligence,2,Revenue,Previous week,Test,4725.43,6458.0
+2025-12-10,Business,1,Demand,Historical weekly mean,Test,7.0,16.163265306122447
+2025-12-10,Business,1,Demand,Lasso α=0.1,Test,7.0,15.9926769731489
+2025-12-10,Business,1,Demand,Previous week,Test,7.0,20.0
+2025-12-10,Business,1,Revenue,Historical weekly mean,Test,1710.06,3510.278775510204
+2025-12-10,Business,1,Revenue,Previous week,Test,1710.06,4478.14
+2025-12-10,Business,1,Revenue,Random forest depth 9,Test,1710.06,3436.385104369173
+2025-12-10,Business,2,Demand,Historical weekly mean,Test,7.0,16.083333333333332
+2025-12-10,Business,2,Demand,Lasso α=0.1,Test,7.0,15.98415346121768
+2025-12-10,Business,2,Demand,Previous week,Test,7.0,15.0
+2025-12-10,Business,2,Revenue,Historical weekly mean,Test,1710.06,3490.115
+2025-12-10,Business,2,Revenue,Previous week,Test,1710.06,3258.2200000000003
+2025-12-10,Cybersecurity,1,Demand,Historical weekly mean,Test,15.0,15.795918367346939
+2025-12-10,Cybersecurity,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-12-10,Cybersecurity,1,Demand,Previous week,Test,15.0,18.0
+2025-12-10,Cybersecurity,1,Revenue,Historical weekly mean,Test,1577.04,1142.549387755102
+2025-12-10,Cybersecurity,1,Revenue,Previous week,Test,1577.04,1971.3
+2025-12-10,Cybersecurity,1,Revenue,Random forest depth 9,Test,1577.04,1247.254184309263
+2025-12-10,Cybersecurity,2,Demand,Historical weekly mean,Test,15.0,15.75
+2025-12-10,Cybersecurity,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-12-10,Cybersecurity,2,Demand,Previous week,Test,15.0,18.0
+2025-12-10,Cybersecurity,2,Revenue,Historical weekly mean,Test,1577.04,1125.2837499999998
+2025-12-10,Cybersecurity,2,Revenue,Previous week,Test,1577.04,2365.56
+2025-12-10,Data Science,1,Demand,Historical weekly mean,Test,22.0,17.612244897959183
+2025-12-10,Data Science,1,Demand,Lasso α=0.1,Test,22.0,15.9926769731489
+2025-12-10,Data Science,1,Demand,Previous week,Test,22.0,19.0
+2025-12-10,Data Science,1,Revenue,Historical weekly mean,Test,1369.43,1508.0859183673472
+2025-12-10,Data Science,1,Revenue,Previous week,Test,1369.43,1786.68
+2025-12-10,Data Science,1,Revenue,Random forest depth 9,Test,1369.43,1135.6460629033065
+2025-12-10,Data Science,2,Demand,Historical weekly mean,Test,22.0,17.583333333333332
+2025-12-10,Data Science,2,Demand,Lasso α=0.1,Test,22.0,15.98415346121768
+2025-12-10,Data Science,2,Demand,Previous week,Test,22.0,19.0
+2025-12-10,Data Science,2,Revenue,Historical weekly mean,Test,1369.43,1502.2818750000001
+2025-12-10,Data Science,2,Revenue,Previous week,Test,1369.43,1733.21
+2025-12-10,Design,1,Demand,Historical weekly mean,Test,22.0,15.883630047763788
+2025-12-10,Design,1,Demand,Lasso α=0.1,Test,22.0,15.9926769731489
+2025-12-10,Design,1,Demand,Previous week,Test,22.0,17.0
+2025-12-10,Design,1,Revenue,Historical weekly mean,Test,1105.48,812.189387755102
+2025-12-10,Design,1,Revenue,Previous week,Test,1105.48,0.0
+2025-12-10,Design,1,Revenue,Random forest depth 9,Test,1105.48,861.8454838930683
+2025-12-10,Design,2,Demand,Historical weekly mean,Test,22.0,15.860507246376812
+2025-12-10,Design,2,Demand,Lasso α=0.1,Test,22.0,15.98415346121768
+2025-12-10,Design,2,Demand,Previous week,Test,22.0,15.0
+2025-12-10,Design,2,Revenue,Historical weekly mean,Test,1105.48,829.11
+2025-12-10,Design,2,Revenue,Previous week,Test,1105.48,552.74
+2025-12-10,Digital Marketing,1,Demand,Historical weekly mean,Test,7.0,15.714285714285714
+2025-12-10,Digital Marketing,1,Demand,Lasso α=0.1,Test,7.0,15.9926769731489
+2025-12-10,Digital Marketing,1,Demand,Previous week,Test,7.0,16.0
+2025-12-10,Digital Marketing,1,Revenue,Historical weekly mean,Test,212.39,1112.0410204081631
+2025-12-10,Digital Marketing,1,Revenue,Previous week,Test,212.39,602.12
+2025-12-10,Digital Marketing,1,Revenue,Random forest depth 9,Test,212.39,1276.9369455660067
+2025-12-10,Digital Marketing,2,Demand,Historical weekly mean,Test,7.0,15.708333333333334
+2025-12-10,Digital Marketing,2,Demand,Lasso α=0.1,Test,7.0,15.98415346121768
+2025-12-10,Digital Marketing,2,Demand,Previous week,Test,7.0,18.0
+2025-12-10,Digital Marketing,2,Revenue,Historical weekly mean,Test,212.39,1122.664375
+2025-12-10,Digital Marketing,2,Revenue,Previous week,Test,212.39,744.41
+2025-12-10,Finance,1,Demand,Historical weekly mean,Test,17.0,16.632653061224488
+2025-12-10,Finance,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-12-10,Finance,1,Demand,Previous week,Test,17.0,16.0
+2025-12-10,Finance,1,Revenue,Historical weekly mean,Test,702.9200000000001,540.5085714285715
+2025-12-10,Finance,1,Revenue,Previous week,Test,702.9200000000001,410.98
+2025-12-10,Finance,1,Revenue,Random forest depth 9,Test,702.9200000000001,532.5450239890201
+2025-12-10,Finance,2,Demand,Historical weekly mean,Test,17.0,16.645833333333336
+2025-12-10,Finance,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-12-10,Finance,2,Demand,Previous week,Test,17.0,13.0
+2025-12-10,Finance,2,Revenue,Historical weekly mean,Test,702.9200000000001,543.2070833333335
+2025-12-10,Finance,2,Revenue,Previous week,Test,702.9200000000001,464.84000000000003
+2025-12-10,Machine Learning,1,Demand,Historical weekly mean,Test,12.0,15.775510204081632
+2025-12-10,Machine Learning,1,Demand,Lasso α=0.1,Test,12.0,15.9926769731489
+2025-12-10,Machine Learning,1,Demand,Previous week,Test,12.0,12.0
+2025-12-10,Machine Learning,1,Revenue,Historical weekly mean,Test,0.0,2.6265306122448977
+2025-12-10,Machine Learning,1,Revenue,Previous week,Test,0.0,3.9
+2025-12-10,Machine Learning,1,Revenue,Random forest depth 9,Test,0.0,2.809407091504596
+2025-12-10,Machine Learning,2,Demand,Historical weekly mean,Test,12.0,15.854166666666668
+2025-12-10,Machine Learning,2,Demand,Lasso α=0.1,Test,12.0,15.98415346121768
+2025-12-10,Machine Learning,2,Demand,Previous week,Test,12.0,15.0
+2025-12-10,Machine Learning,2,Revenue,Historical weekly mean,Test,0.0,2.6
+2025-12-10,Machine Learning,2,Revenue,Previous week,Test,0.0,0.78
+2025-12-10,Marketing,1,Demand,Historical weekly mean,Test,18.0,15.591836734693878
+2025-12-10,Marketing,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-12-10,Marketing,1,Demand,Previous week,Test,18.0,15.0
+2025-12-10,Marketing,1,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-12-10,Marketing,1,Revenue,Previous week,Test,0.0,0.0
+2025-12-10,Marketing,1,Revenue,Random forest depth 9,Test,0.0,0.0
+2025-12-10,Marketing,2,Demand,Historical weekly mean,Test,18.0,15.604166666666666
+2025-12-10,Marketing,2,Demand,Lasso α=0.1,Test,18.0,15.98415346121768
+2025-12-10,Marketing,2,Demand,Previous week,Test,18.0,15.0
+2025-12-10,Marketing,2,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-12-10,Marketing,2,Revenue,Previous week,Test,0.0,0.0
+2025-12-10,Programming,1,Demand,Historical weekly mean,Test,12.0,15.63265306122449
+2025-12-10,Programming,1,Demand,Lasso α=0.1,Test,12.0,15.9926769731489
+2025-12-10,Programming,1,Demand,Previous week,Test,12.0,15.0
+2025-12-10,Programming,1,Revenue,Historical weekly mean,Test,944.56,1513.2236734693877
+2025-12-10,Programming,1,Revenue,Previous week,Test,944.56,1889.12
+2025-12-10,Programming,1,Revenue,Random forest depth 9,Test,944.56,1386.3127840630686
+2025-12-10,Programming,2,Demand,Historical weekly mean,Test,12.0,15.645833333333334
+2025-12-10,Programming,2,Demand,Lasso α=0.1,Test,12.0,15.98415346121768
+2025-12-10,Programming,2,Demand,Previous week,Test,12.0,17.0
+2025-12-10,Programming,2,Revenue,Historical weekly mean,Test,944.56,1505.3925
+2025-12-10,Programming,2,Revenue,Previous week,Test,944.56,944.56
+2025-12-10,Project Management,1,Demand,Historical weekly mean,Test,17.0,15.979591836734693
+2025-12-10,Project Management,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-12-10,Project Management,1,Demand,Previous week,Test,17.0,16.0
+2025-12-10,Project Management,1,Revenue,Historical weekly mean,Test,2694.7000000000003,3250.165306122449
+2025-12-10,Project Management,1,Revenue,Previous week,Test,2694.7000000000003,3737.1500000000005
+2025-12-10,Project Management,1,Revenue,Random forest depth 9,Test,2694.7000000000003,3018.380879617878
+2025-12-10,Project Management,2,Demand,Historical weekly mean,Test,17.0,15.979166666666666
+2025-12-10,Project Management,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-12-10,Project Management,2,Demand,Previous week,Test,17.0,20.0
+2025-12-10,Project Management,2,Revenue,Historical weekly mean,Test,2694.7000000000003,3240.0197916666666
+2025-12-10,Project Management,2,Revenue,Previous week,Test,2694.7000000000003,4353.37
+2025-12-10,Web Development,1,Demand,Historical weekly mean,Test,22.0,16.142857142857142
+2025-12-10,Web Development,1,Demand,Lasso α=0.1,Test,22.0,15.9926769731489
+2025-12-10,Web Development,1,Demand,Previous week,Test,22.0,20.0
+2025-12-10,Web Development,1,Revenue,Historical weekly mean,Test,476.05,316.7387755102041
+2025-12-10,Web Development,1,Revenue,Previous week,Test,476.05,438.16
+2025-12-10,Web Development,1,Revenue,Random forest depth 9,Test,476.05,316.7476843836551
+2025-12-10,Web Development,2,Demand,Historical weekly mean,Test,22.0,16.0625
+2025-12-10,Web Development,2,Demand,Lasso α=0.1,Test,22.0,15.98415346121768
+2025-12-10,Web Development,2,Demand,Previous week,Test,22.0,13.0
+2025-12-10,Web Development,2,Revenue,Historical weekly mean,Test,476.05,314.2091666666667
+2025-12-10,Web Development,2,Revenue,Previous week,Test,476.05,380.84000000000003
+2025-12-17,Artificial Intelligence,1,Demand,Historical weekly mean,Test,18.0,16.0
+2025-12-17,Artificial Intelligence,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-12-17,Artificial Intelligence,1,Demand,Previous week,Test,18.0,15.0
+2025-12-17,Artificial Intelligence,1,Revenue,Historical weekly mean,Test,2903.71,3942.0352
+2025-12-17,Artificial Intelligence,1,Revenue,Previous week,Test,2903.71,4725.43
+2025-12-17,Artificial Intelligence,1,Revenue,Random forest depth 9,Test,2903.71,3878.1812310897176
+2025-12-17,Artificial Intelligence,2,Demand,Historical weekly mean,Test,18.0,16.02040816326531
+2025-12-17,Artificial Intelligence,2,Demand,Lasso α=0.1,Test,18.0,15.98415346121768
+2025-12-17,Artificial Intelligence,2,Demand,Previous week,Test,18.0,18.0
+2025-12-17,Artificial Intelligence,2,Revenue,Historical weekly mean,Test,2903.71,3926.047551020408
+2025-12-17,Artificial Intelligence,2,Revenue,Previous week,Test,2903.71,3656.91
+2025-12-17,Business,1,Demand,Historical weekly mean,Test,13.0,15.98
+2025-12-17,Business,1,Demand,Lasso α=0.1,Test,13.0,15.9926769731489
+2025-12-17,Business,1,Demand,Previous week,Test,13.0,7.0
+2025-12-17,Business,1,Revenue,Historical weekly mean,Test,4231.84,3474.2744
+2025-12-17,Business,1,Revenue,Previous week,Test,4231.84,1710.06
+2025-12-17,Business,1,Revenue,Random forest depth 9,Test,4231.84,3405.941177688563
+2025-12-17,Business,2,Demand,Historical weekly mean,Test,13.0,16.163265306122447
+2025-12-17,Business,2,Demand,Lasso α=0.1,Test,13.0,15.98415346121768
+2025-12-17,Business,2,Demand,Previous week,Test,13.0,20.0
+2025-12-17,Business,2,Revenue,Historical weekly mean,Test,4231.84,3510.278775510204
+2025-12-17,Business,2,Revenue,Previous week,Test,4231.84,4478.14
+2025-12-17,Cybersecurity,1,Demand,Historical weekly mean,Test,16.0,15.780000000000001
+2025-12-17,Cybersecurity,1,Demand,Lasso α=0.1,Test,16.0,15.9926769731489
+2025-12-17,Cybersecurity,1,Demand,Previous week,Test,16.0,15.0
+2025-12-17,Cybersecurity,1,Revenue,Historical weekly mean,Test,788.52,1151.2392
+2025-12-17,Cybersecurity,1,Revenue,Previous week,Test,788.52,1577.04
+2025-12-17,Cybersecurity,1,Revenue,Random forest depth 9,Test,788.52,988.2251454199848
+2025-12-17,Cybersecurity,2,Demand,Historical weekly mean,Test,16.0,15.795918367346939
+2025-12-17,Cybersecurity,2,Demand,Lasso α=0.1,Test,16.0,15.98415346121768
+2025-12-17,Cybersecurity,2,Demand,Previous week,Test,16.0,18.0
+2025-12-17,Cybersecurity,2,Revenue,Historical weekly mean,Test,788.52,1142.549387755102
+2025-12-17,Cybersecurity,2,Revenue,Previous week,Test,788.52,1971.3
+2025-12-17,Data Science,1,Demand,Historical weekly mean,Test,13.0,17.7
+2025-12-17,Data Science,1,Demand,Lasso α=0.1,Test,13.0,15.9926769731489
+2025-12-17,Data Science,1,Demand,Previous week,Test,13.0,22.0
+2025-12-17,Data Science,1,Revenue,Historical weekly mean,Test,534.9300000000001,1505.3128
+2025-12-17,Data Science,1,Revenue,Previous week,Test,534.9300000000001,1369.43
+2025-12-17,Data Science,1,Revenue,Random forest depth 9,Test,534.9300000000001,1151.6699678798668
+2025-12-17,Data Science,2,Demand,Historical weekly mean,Test,13.0,17.612244897959183
+2025-12-17,Data Science,2,Demand,Lasso α=0.1,Test,13.0,15.98415346121768
+2025-12-17,Data Science,2,Demand,Previous week,Test,13.0,19.0
+2025-12-17,Data Science,2,Revenue,Historical weekly mean,Test,534.9300000000001,1508.0859183673472
+2025-12-17,Data Science,2,Revenue,Previous week,Test,534.9300000000001,1786.68
+2025-12-17,Design,1,Demand,Historical weekly mean,Test,16.0,16.0075
+2025-12-17,Design,1,Demand,Lasso α=0.1,Test,16.0,15.9926769731489
+2025-12-17,Design,1,Demand,Previous week,Test,16.0,22.0
+2025-12-17,Design,1,Revenue,Historical weekly mean,Test,1105.48,818.0552
+2025-12-17,Design,1,Revenue,Previous week,Test,1105.48,1105.48
+2025-12-17,Design,1,Revenue,Random forest depth 9,Test,1105.48,865.9115455501815
+2025-12-17,Design,2,Demand,Historical weekly mean,Test,16.0,15.883630047763788
+2025-12-17,Design,2,Demand,Lasso α=0.1,Test,16.0,15.98415346121768
+2025-12-17,Design,2,Demand,Previous week,Test,16.0,17.0
+2025-12-17,Design,2,Revenue,Historical weekly mean,Test,1105.48,812.189387755102
+2025-12-17,Design,2,Revenue,Previous week,Test,1105.48,0.0
+2025-12-17,Digital Marketing,1,Demand,Historical weekly mean,Test,12.0,15.54
+2025-12-17,Digital Marketing,1,Demand,Lasso α=0.1,Test,12.0,15.9926769731489
+2025-12-17,Digital Marketing,1,Demand,Previous week,Test,12.0,7.0
+2025-12-17,Digital Marketing,1,Revenue,Historical weekly mean,Test,779.46,1094.048
+2025-12-17,Digital Marketing,1,Revenue,Previous week,Test,779.46,212.39
+2025-12-17,Digital Marketing,1,Revenue,Random forest depth 9,Test,779.46,1331.161955688959
+2025-12-17,Digital Marketing,2,Demand,Historical weekly mean,Test,12.0,15.714285714285714
+2025-12-17,Digital Marketing,2,Demand,Lasso α=0.1,Test,12.0,15.98415346121768
+2025-12-17,Digital Marketing,2,Demand,Previous week,Test,12.0,16.0
+2025-12-17,Digital Marketing,2,Revenue,Historical weekly mean,Test,779.46,1112.0410204081631
+2025-12-17,Digital Marketing,2,Revenue,Previous week,Test,779.46,602.12
+2025-12-17,Finance,1,Demand,Historical weekly mean,Test,17.0,16.64
+2025-12-17,Finance,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-12-17,Finance,1,Demand,Previous week,Test,17.0,17.0
+2025-12-17,Finance,1,Revenue,Historical weekly mean,Test,280.62,543.7568
+2025-12-17,Finance,1,Revenue,Previous week,Test,280.62,702.9200000000001
+2025-12-17,Finance,1,Revenue,Random forest depth 9,Test,280.62,526.2342474684967
+2025-12-17,Finance,2,Demand,Historical weekly mean,Test,17.0,16.632653061224488
+2025-12-17,Finance,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-12-17,Finance,2,Demand,Previous week,Test,17.0,16.0
+2025-12-17,Finance,2,Revenue,Historical weekly mean,Test,280.62,540.5085714285715
+2025-12-17,Finance,2,Revenue,Previous week,Test,280.62,410.98
+2025-12-17,Machine Learning,1,Demand,Historical weekly mean,Test,15.0,15.7
+2025-12-17,Machine Learning,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-12-17,Machine Learning,1,Demand,Previous week,Test,15.0,12.0
+2025-12-17,Machine Learning,1,Revenue,Historical weekly mean,Test,2.34,2.574
+2025-12-17,Machine Learning,1,Revenue,Previous week,Test,2.34,0.0
+2025-12-17,Machine Learning,1,Revenue,Random forest depth 9,Test,2.34,2.7877179270232113
+2025-12-17,Machine Learning,2,Demand,Historical weekly mean,Test,15.0,15.775510204081632
+2025-12-17,Machine Learning,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-12-17,Machine Learning,2,Demand,Previous week,Test,15.0,12.0
+2025-12-17,Machine Learning,2,Revenue,Historical weekly mean,Test,2.34,2.6265306122448977
+2025-12-17,Machine Learning,2,Revenue,Previous week,Test,2.34,3.9
+2025-12-17,Marketing,1,Demand,Historical weekly mean,Test,13.0,15.64
+2025-12-17,Marketing,1,Demand,Lasso α=0.1,Test,13.0,15.9926769731489
+2025-12-17,Marketing,1,Demand,Previous week,Test,13.0,18.0
+2025-12-17,Marketing,1,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-12-17,Marketing,1,Revenue,Previous week,Test,0.0,0.0
+2025-12-17,Marketing,1,Revenue,Random forest depth 9,Test,0.0,0.0
+2025-12-17,Marketing,2,Demand,Historical weekly mean,Test,13.0,15.591836734693878
+2025-12-17,Marketing,2,Demand,Lasso α=0.1,Test,13.0,15.98415346121768
+2025-12-17,Marketing,2,Demand,Previous week,Test,13.0,15.0
+2025-12-17,Marketing,2,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-12-17,Marketing,2,Revenue,Previous week,Test,0.0,0.0
+2025-12-17,Programming,1,Demand,Historical weekly mean,Test,16.0,15.56
+2025-12-17,Programming,1,Demand,Lasso α=0.1,Test,16.0,15.9926769731489
+2025-12-17,Programming,1,Demand,Previous week,Test,16.0,12.0
+2025-12-17,Programming,1,Revenue,Historical weekly mean,Test,1416.84,1501.8503999999998
+2025-12-17,Programming,1,Revenue,Previous week,Test,1416.84,944.56
+2025-12-17,Programming,1,Revenue,Random forest depth 9,Test,1416.84,1578.5155217624838
+2025-12-17,Programming,2,Demand,Historical weekly mean,Test,16.0,15.63265306122449
+2025-12-17,Programming,2,Demand,Lasso α=0.1,Test,16.0,15.98415346121768
+2025-12-17,Programming,2,Demand,Previous week,Test,16.0,15.0
+2025-12-17,Programming,2,Revenue,Historical weekly mean,Test,1416.84,1513.2236734693877
+2025-12-17,Programming,2,Revenue,Previous week,Test,1416.84,1889.12
+2025-12-17,Project Management,1,Demand,Historical weekly mean,Test,16.0,16.0
+2025-12-17,Project Management,1,Demand,Lasso α=0.1,Test,16.0,15.9926769731489
+2025-12-17,Project Management,1,Demand,Previous week,Test,16.0,17.0
+2025-12-17,Project Management,1,Revenue,Historical weekly mean,Test,3402.74,3239.0560000000005
+2025-12-17,Project Management,1,Revenue,Previous week,Test,3402.74,2694.7000000000003
+2025-12-17,Project Management,1,Revenue,Random forest depth 9,Test,3402.74,2740.939084905288
+2025-12-17,Project Management,2,Demand,Historical weekly mean,Test,16.0,15.979591836734693
+2025-12-17,Project Management,2,Demand,Lasso α=0.1,Test,16.0,15.98415346121768
+2025-12-17,Project Management,2,Demand,Previous week,Test,16.0,16.0
+2025-12-17,Project Management,2,Revenue,Historical weekly mean,Test,3402.74,3250.165306122449
+2025-12-17,Project Management,2,Revenue,Previous week,Test,3402.74,3737.1500000000005
+2025-12-17,Web Development,1,Demand,Historical weekly mean,Test,17.0,16.259999999999998
+2025-12-17,Web Development,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-12-17,Web Development,1,Demand,Previous week,Test,17.0,22.0
+2025-12-17,Web Development,1,Revenue,Historical weekly mean,Test,380.84000000000003,319.925
+2025-12-17,Web Development,1,Revenue,Previous week,Test,380.84000000000003,476.05
+2025-12-17,Web Development,1,Revenue,Random forest depth 9,Test,380.84000000000003,289.64734382417123
+2025-12-17,Web Development,2,Demand,Historical weekly mean,Test,17.0,16.142857142857142
+2025-12-17,Web Development,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-12-17,Web Development,2,Demand,Previous week,Test,17.0,20.0
+2025-12-17,Web Development,2,Revenue,Historical weekly mean,Test,380.84000000000003,316.7387755102041
+2025-12-17,Web Development,2,Revenue,Previous week,Test,380.84000000000003,438.16
+2025-12-24,Artificial Intelligence,1,Demand,Historical weekly mean,Test,11.0,16.03921568627451
+2025-12-24,Artificial Intelligence,1,Demand,Lasso α=0.1,Test,11.0,15.9926769731489
+2025-12-24,Artificial Intelligence,1,Demand,Previous week,Test,11.0,18.0
+2025-12-24,Artificial Intelligence,1,Revenue,Historical weekly mean,Test,2745.2,3921.675882352941
+2025-12-24,Artificial Intelligence,1,Revenue,Previous week,Test,2745.2,2903.71
+2025-12-24,Artificial Intelligence,1,Revenue,Random forest depth 9,Test,2745.2,3910.214366422366
+2025-12-24,Artificial Intelligence,2,Demand,Historical weekly mean,Test,11.0,16.0
+2025-12-24,Artificial Intelligence,2,Demand,Lasso α=0.1,Test,11.0,15.98415346121768
+2025-12-24,Artificial Intelligence,2,Demand,Previous week,Test,11.0,15.0
+2025-12-24,Artificial Intelligence,2,Revenue,Historical weekly mean,Test,2745.2,3942.0352
+2025-12-24,Artificial Intelligence,2,Revenue,Previous week,Test,2745.2,4725.43
+2025-12-24,Business,1,Demand,Historical weekly mean,Test,21.0,15.92156862745098
+2025-12-24,Business,1,Demand,Lasso α=0.1,Test,21.0,15.9926769731489
+2025-12-24,Business,1,Demand,Previous week,Test,21.0,13.0
+2025-12-24,Business,1,Revenue,Historical weekly mean,Test,3582.02,3489.1286274509803
+2025-12-24,Business,1,Revenue,Previous week,Test,3582.02,4231.84
+2025-12-24,Business,1,Revenue,Random forest depth 9,Test,3582.02,3274.079495082896
+2025-12-24,Business,2,Demand,Historical weekly mean,Test,21.0,15.98
+2025-12-24,Business,2,Demand,Lasso α=0.1,Test,21.0,15.98415346121768
+2025-12-24,Business,2,Demand,Previous week,Test,21.0,7.0
+2025-12-24,Business,2,Revenue,Historical weekly mean,Test,3582.02,3474.2744
+2025-12-24,Business,2,Revenue,Previous week,Test,3582.02,1710.06
+2025-12-24,Cybersecurity,1,Demand,Historical weekly mean,Test,14.0,15.784313725490197
+2025-12-24,Cybersecurity,1,Demand,Lasso α=0.1,Test,14.0,15.9926769731489
+2025-12-24,Cybersecurity,1,Demand,Previous week,Test,14.0,16.0
+2025-12-24,Cybersecurity,1,Revenue,Historical weekly mean,Test,788.52,1144.1270588235293
+2025-12-24,Cybersecurity,1,Revenue,Previous week,Test,788.52,788.52
+2025-12-24,Cybersecurity,1,Revenue,Random forest depth 9,Test,788.52,938.190782733338
+2025-12-24,Cybersecurity,2,Demand,Historical weekly mean,Test,14.0,15.780000000000001
+2025-12-24,Cybersecurity,2,Demand,Lasso α=0.1,Test,14.0,15.98415346121768
+2025-12-24,Cybersecurity,2,Demand,Previous week,Test,14.0,15.0
+2025-12-24,Cybersecurity,2,Revenue,Historical weekly mean,Test,788.52,1151.2392
+2025-12-24,Cybersecurity,2,Revenue,Previous week,Test,788.52,1577.04
+2025-12-24,Data Science,1,Demand,Historical weekly mean,Test,18.0,17.607843137254903
+2025-12-24,Data Science,1,Demand,Lasso α=0.1,Test,18.0,15.9926769731489
+2025-12-24,Data Science,1,Demand,Previous week,Test,18.0,13.0
+2025-12-24,Data Science,1,Revenue,Historical weekly mean,Test,1251.75,1486.2856862745098
+2025-12-24,Data Science,1,Revenue,Previous week,Test,1251.75,534.9300000000001
+2025-12-24,Data Science,1,Revenue,Random forest depth 9,Test,1251.75,1194.2167833548883
+2025-12-24,Data Science,2,Demand,Historical weekly mean,Test,18.0,17.7
+2025-12-24,Data Science,2,Demand,Lasso α=0.1,Test,18.0,15.98415346121768
+2025-12-24,Data Science,2,Demand,Previous week,Test,18.0,22.0
+2025-12-24,Data Science,2,Revenue,Historical weekly mean,Test,1251.75,1505.3128
+2025-12-24,Data Science,2,Revenue,Previous week,Test,1251.75,1369.43
+2025-12-24,Design,1,Demand,Historical weekly mean,Test,17.0,16.00720288115246
+2025-12-24,Design,1,Demand,Lasso α=0.1,Test,17.0,15.9926769731489
+2025-12-24,Design,1,Demand,Previous week,Test,17.0,16.0
+2025-12-24,Design,1,Revenue,Historical weekly mean,Test,1105.48,823.6909803921568
+2025-12-24,Design,1,Revenue,Previous week,Test,1105.48,1105.48
+2025-12-24,Design,1,Revenue,Random forest depth 9,Test,1105.48,802.5048385089373
+2025-12-24,Design,2,Demand,Historical weekly mean,Test,17.0,16.0075
+2025-12-24,Design,2,Demand,Lasso α=0.1,Test,17.0,15.98415346121768
+2025-12-24,Design,2,Demand,Previous week,Test,17.0,22.0
+2025-12-24,Design,2,Revenue,Historical weekly mean,Test,1105.48,818.0552
+2025-12-24,Design,2,Revenue,Previous week,Test,1105.48,1105.48
+2025-12-24,Digital Marketing,1,Demand,Historical weekly mean,Test,19.0,15.470588235294118
+2025-12-24,Digital Marketing,1,Demand,Lasso α=0.1,Test,19.0,15.9926769731489
+2025-12-24,Digital Marketing,1,Demand,Previous week,Test,19.0,12.0
+2025-12-24,Digital Marketing,1,Revenue,Historical weekly mean,Test,779.46,1087.8796078431374
+2025-12-24,Digital Marketing,1,Revenue,Previous week,Test,779.46,779.46
+2025-12-24,Digital Marketing,1,Revenue,Random forest depth 9,Test,779.46,1214.9493181550174
+2025-12-24,Digital Marketing,2,Demand,Historical weekly mean,Test,19.0,15.54
+2025-12-24,Digital Marketing,2,Demand,Lasso α=0.1,Test,19.0,15.98415346121768
+2025-12-24,Digital Marketing,2,Demand,Previous week,Test,19.0,7.0
+2025-12-24,Digital Marketing,2,Revenue,Historical weekly mean,Test,779.46,1094.048
+2025-12-24,Digital Marketing,2,Revenue,Previous week,Test,779.46,212.39
+2025-12-24,Finance,1,Demand,Historical weekly mean,Test,15.0,16.647058823529413
+2025-12-24,Finance,1,Demand,Lasso α=0.1,Test,15.0,15.9926769731489
+2025-12-24,Finance,1,Demand,Previous week,Test,15.0,17.0
+2025-12-24,Finance,1,Revenue,Historical weekly mean,Test,637.74,538.5972549019608
+2025-12-24,Finance,1,Revenue,Previous week,Test,637.74,280.62
+2025-12-24,Finance,1,Revenue,Random forest depth 9,Test,637.74,500.62424400707704
+2025-12-24,Finance,2,Demand,Historical weekly mean,Test,15.0,16.64
+2025-12-24,Finance,2,Demand,Lasso α=0.1,Test,15.0,15.98415346121768
+2025-12-24,Finance,2,Demand,Previous week,Test,15.0,17.0
+2025-12-24,Finance,2,Revenue,Historical weekly mean,Test,637.74,543.7568
+2025-12-24,Finance,2,Revenue,Previous week,Test,637.74,702.9200000000001
+2025-12-24,Machine Learning,1,Demand,Historical weekly mean,Test,19.0,15.686274509803921
+2025-12-24,Machine Learning,1,Demand,Lasso α=0.1,Test,19.0,15.9926769731489
+2025-12-24,Machine Learning,1,Demand,Previous week,Test,19.0,15.0
+2025-12-24,Machine Learning,1,Revenue,Historical weekly mean,Test,2.34,2.5694117647058823
+2025-12-24,Machine Learning,1,Revenue,Previous week,Test,2.34,2.34
+2025-12-24,Machine Learning,1,Revenue,Random forest depth 9,Test,2.34,2.9852445917532173
+2025-12-24,Machine Learning,2,Demand,Historical weekly mean,Test,19.0,15.7
+2025-12-24,Machine Learning,2,Demand,Lasso α=0.1,Test,19.0,15.98415346121768
+2025-12-24,Machine Learning,2,Demand,Previous week,Test,19.0,12.0
+2025-12-24,Machine Learning,2,Revenue,Historical weekly mean,Test,2.34,2.574
+2025-12-24,Machine Learning,2,Revenue,Previous week,Test,2.34,0.0
+2025-12-24,Marketing,1,Demand,Historical weekly mean,Test,11.0,15.588235294117647
+2025-12-24,Marketing,1,Demand,Lasso α=0.1,Test,11.0,15.9926769731489
+2025-12-24,Marketing,1,Demand,Previous week,Test,11.0,13.0
+2025-12-24,Marketing,1,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-12-24,Marketing,1,Revenue,Previous week,Test,0.0,0.0
+2025-12-24,Marketing,1,Revenue,Random forest depth 9,Test,0.0,0.0
+2025-12-24,Marketing,2,Demand,Historical weekly mean,Test,11.0,15.64
+2025-12-24,Marketing,2,Demand,Lasso α=0.1,Test,11.0,15.98415346121768
+2025-12-24,Marketing,2,Demand,Previous week,Test,11.0,18.0
+2025-12-24,Marketing,2,Revenue,Historical weekly mean,Test,0.0,0.0
+2025-12-24,Marketing,2,Revenue,Previous week,Test,0.0,0.0
+2025-12-24,Programming,1,Demand,Historical weekly mean,Test,12.0,15.568627450980392
+2025-12-24,Programming,1,Demand,Lasso α=0.1,Test,12.0,15.9926769731489
+2025-12-24,Programming,1,Demand,Previous week,Test,12.0,16.0
+2025-12-24,Programming,1,Revenue,Historical weekly mean,Test,944.56,1500.1835294117648
+2025-12-24,Programming,1,Revenue,Previous week,Test,944.56,1416.84
+2025-12-24,Programming,1,Revenue,Random forest depth 9,Test,944.56,1609.5067756846177
+2025-12-24,Programming,2,Demand,Historical weekly mean,Test,12.0,15.56
+2025-12-24,Programming,2,Demand,Lasso α=0.1,Test,12.0,15.98415346121768
+2025-12-24,Programming,2,Demand,Previous week,Test,12.0,12.0
+2025-12-24,Programming,2,Revenue,Historical weekly mean,Test,944.56,1501.8503999999998
+2025-12-24,Programming,2,Revenue,Previous week,Test,944.56,944.56
+2025-12-24,Project Management,1,Demand,Historical weekly mean,Test,13.0,16.0
+2025-12-24,Project Management,1,Demand,Lasso α=0.1,Test,13.0,15.9926769731489
+2025-12-24,Project Management,1,Demand,Previous week,Test,13.0,16.0
+2025-12-24,Project Management,1,Revenue,Historical weekly mean,Test,3747.67,3242.265490196078
+2025-12-24,Project Management,1,Revenue,Previous week,Test,3747.67,3402.74
+2025-12-24,Project Management,1,Revenue,Random forest depth 9,Test,3747.67,2977.0132503473556
+2025-12-24,Project Management,2,Demand,Historical weekly mean,Test,13.0,16.0
+2025-12-24,Project Management,2,Demand,Lasso α=0.1,Test,13.0,15.98415346121768
+2025-12-24,Project Management,2,Demand,Previous week,Test,13.0,17.0
+2025-12-24,Project Management,2,Revenue,Historical weekly mean,Test,3747.67,3239.0560000000005
+2025-12-24,Project Management,2,Revenue,Previous week,Test,3747.67,2694.7000000000003
+2025-12-24,Web Development,1,Demand,Historical weekly mean,Test,14.0,16.274509803921568
+2025-12-24,Web Development,1,Demand,Lasso α=0.1,Test,14.0,15.9926769731489
+2025-12-24,Web Development,1,Demand,Previous week,Test,14.0,17.0
+2025-12-24,Web Development,1,Revenue,Historical weekly mean,Test,305.06,321.1194117647059
+2025-12-24,Web Development,1,Revenue,Previous week,Test,305.06,380.84000000000003
+2025-12-24,Web Development,1,Revenue,Random forest depth 9,Test,305.06,272.9185817440214
+2025-12-24,Web Development,2,Demand,Historical weekly mean,Test,14.0,16.259999999999998
+2025-12-24,Web Development,2,Demand,Lasso α=0.1,Test,14.0,15.98415346121768
+2025-12-24,Web Development,2,Demand,Previous week,Test,14.0,22.0
+2025-12-24,Web Development,2,Revenue,Historical weekly mean,Test,305.06,319.925
+2025-12-24,Web Development,2,Revenue,Previous week,Test,305.06,476.05

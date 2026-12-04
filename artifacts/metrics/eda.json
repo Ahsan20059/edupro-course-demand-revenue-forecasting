@@ -1,0 +1,28 @@
+{
+  "course_types": {
+    "Free": 38,
+    "Paid": 22
+  },
+  "course_levels": {
+    "Beginner": 21,
+    "Advanced": 21,
+    "Intermediate": 18
+  },
+  "mean_price": 92.98633333333333,
+  "median_price": 0.0,
+  "median_duration": 28.505,
+  "mean_course_rating": 3.097833333333333,
+  "mean_teacher_rating": 3.1249999999999996,
+  "median_teacher_experience": 6.0,
+  "top_three_revenue_share": 0.6072283642601677,
+  "top_category": "Artificial Intelligence",
+  "top_category_revenue": 202750.66999999998,
+  "top_demand_category": "Data Science",
+  "top_demand_count": 916,
+  "highest_revenue_course_share": 0.09372808098533882,
+  "spearman_price_demand": -0.1589372726984826,
+  "spearman_price_revenue": 0.9994041190272243,
+  "spearman_duration_demand": -0.07354169462519591,
+  "spearman_rating_demand": 0.281392556263957,
+  "exact_expertise_match_share": 0.4111
+}

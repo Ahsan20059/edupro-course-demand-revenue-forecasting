@@ -1,0 +1,28 @@
+:root { --ink: #20243a; --secondary: #62687d; --brand: #7257d9; }
+html, body, [data-testid="stAppViewContainer"] { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--ink); }
+[data-testid="stMainBlockContainer"] { max-width: 1540px; padding: 2.9rem 2.1rem 2.3rem; }
+[data-testid="stHeader"] { background: #f6f7fb; }
+section[data-testid="stSidebar"] { background: white; border-right: 1px solid #e8eaf2; }
+section[data-testid="stSidebar"][aria-expanded="true"] { min-width: 244px; max-width: 244px; }
+[data-testid="stSidebarNav"] { padding-top: .4rem; }
+[data-testid="stSidebarNav"] a { font-size: .87rem; font-weight: 550; border-radius: 9px; }
+[data-testid="stSidebarNav"] a[aria-current="page"] { background: #ede9fe; color: #5941b8; font-weight: 700; }
+[data-testid="stVerticalBlockBorderWrapper"] > div, [data-testid="stVerticalBlock"][style*="border"] { background: #fff; }
+[data-testid="stPlotlyChart"] { min-width: 0; }
+[data-testid="stHeadingWithActionElements"] h1 { font-size: clamp(1.65rem, 3vw, 2.25rem); font-weight: 750; letter-spacing: -.045em; padding-bottom: .25rem; }
+[data-testid="stHeadingWithActionElements"] h2, [data-testid="stHeadingWithActionElements"] h3 { font-size: 1.08rem; letter-spacing: -.02em; }
+[data-testid="stCaptionContainer"] { color: var(--secondary); }
+.metric { background: #fff; border: 1px solid #e8eaf2; border-radius: 15px; padding: 15px 17px; box-shadow: 0 4px 18px #20243a06; min-height: 119px; }
+.metric-label { color: #62687d; font-size: .81rem; font-weight: 600; display:flex; align-items:center; gap: 8px; }
+.metric-value { font-weight: 750; font-size: clamp(1.25rem, 2.1vw, 1.85rem); letter-spacing: -.04em; margin-top: 7px; overflow-wrap: anywhere; line-height: 1.2; }
+.metric-note { color: #62687d; font-size: .73rem; margin-top: 5px; }
+.chart-panel { background: white; border: 1px solid #e8eaf2; border-radius: 15px; }
+@media (max-width: 950px) { [data-testid="stMainBlockContainer"] { padding-left: 1.15rem; padding-right: 1.15rem; } }
+@media (max-width: 640px) {
+ [data-testid="stMainBlockContainer"] { padding: 3rem .85rem 1rem; }
+ [data-testid="stHorizontalBlock"] { flex-wrap: wrap; gap: .55rem; }
+ [data-testid="stColumn"] { flex: 1 1 100% !important; min-width: 0 !important; }
+}
+.metric-label { min-height: 1.25rem; }
+.metric-label img { flex: 0 0 17px; }
+[data-testid="stSidebarHeader"] { padding-top: .55rem; }
